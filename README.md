@@ -77,6 +77,19 @@ README 其他地方的「真人 150 句」是最後保留進訓練與評測的�
 
 `run1_baseline` 到 `run10` 是各次在 Colab 上跑的腳本，包括嵌入的資料和完整輸出 log。
 
+## 使用的 AI 模型與資料處理
+
+| 用途 | 使用模型 | 紀錄位置 |
+|---|---|---|
+| 雲端分類器（`cloud/`） | DeepSeek v4-flash 思考模式，只靠提示詞 | `cloud/predict_cloud.py` |
+| 老師標註（`teacher_labels.json`） | DeepSeek v4-flash 思考模式 | 每筆有 `teacher`（1／0）與 `conf` |
+| 生成語料 600 句（`train/`） | DeepSeek Flash（`generator: deepseek-flash`） | `taipei_mayor_stance_synthetic_600.jsonl` 每筆都有標；`syn.json`、`sarc600.json` 是同一批文本的精簡版，沒有 `generator` 欄位 |
+| 本地分類器（`local/`） | 微調 `ckiplab/bert-base-chinese`（非生成式） | `local/final_model/` |
+| 對照實驗 | Qwen2.5-1.5B／3B（裸考）、Qwen2.5-3B + LoRA | `experiments/run7` |
+| 期中 2,013 篇弱標籤（`old` 欄位） | DeepSeek 自動標註 | 期中報告流程 |
+
+去識別化：`data/teacher/posts2013.json` 與 `teacher_labels.json` 已移除 PTT 的作者、看板、日期等結構化欄位，保留 `bid`、標題、內文與 `old` 弱標籤；但內文仍保留公開 PTT 的引述帳號（561/1943 篇有「引述《帳號》」）、連結（703/1943 篇）等，`eval/gold.json` 也有 10/69 篇含引述帳號，因此屬於**部分去識別化**，尚未做全文匿名化。
+
 ## 限制
 - 最後保留進訓練與評測的真人標註是 150 句（整學期人工標註共 492 篇／句，見 `data/human_annotations/`），分數會有幾個百分點的誤差。
 - 雲端版每次判斷都要呼叫付費 API，也要連網。
