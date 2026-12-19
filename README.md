@@ -1,0 +1,73 @@
+# 台北市長選舉 PTT 立場分類（綠／藍，含反諷與反串）
+
+物聯網與大數據概論 期末專題。輸入一句 PTT 政黑板的發言，判斷發文者實際偏向哪一方：
+
+- **綠**：沈伯洋／民進黨（y=1）
+- **藍**：蔣萬安／國民黨（y=0）
+
+難點在於反諷和反串。例如字面上在誇某一方，實際上是在酸他。
+
+## 兩個版本
+
+| 版本 | 做法 | 考卷 36 句 | 金標 69 篇 | PTT 真人 150 句 |
+|---|---|---|---|---|
+| 雲端版 `cloud/` | DeepSeek v4-flash 思考模式，靠提示詞判斷，不訓練 | **0.972** | **0.696** | **0.920** |
+| 本地版 `local/` | 微調 ckiplab/bert-base-chinese（0.1B），可離線執行 | 0.80 | 0.66 | 5 折交叉驗證約 0.71 |
+
+本地版的分數是 3 個 seed 的平均。雲端版是單次結果，金標有 1 篇因為 API 呼叫失敗，直接算錯。
+
+### 雲端版
+提示詞已經內建在 `cloud/predict_cloud.py`，包含規則和 3 個範例；範例已確認不跟考卷撞題。程式只用 Python 標準函式庫，金鑰要自己準備。
+
+```bash
+export DEEPSEEK_API_KEY=你的金鑰       # Windows: set DEEPSEEK_API_KEY=...
+python cloud/predict_cloud.py - one "蔣市長好棒棒，大巨蛋漏水都能說成特色"
+# → {"label": "綠", "conf": 0.9}
+python cloud/predict_cloud.py - eval     # 重跑三份測試集（約 17 萬 token）
+```
+`THINK=0` 會關閉思考模式，比較便宜，但準確率會降到大約 0.83／0.68／0.91。
+
+### 本地版
+```bash
+pip install torch transformers
+# 從 Releases 下載 final_model.zip，解壓到 local/final_model/
+python local/predict.py "沈伯洋真的超強，空降台北沒幾個月就把市政名詞背起來了呢"
+```
+訓練設定：lr 2e-5、batch 16、4 epochs、fp16，在 Colab T4 上訓練。訓練資料是 PTT 真人 150 句，加上生成句 600 句。
+
+## 資料 `data/`
+
+| 路徑 | 內容 |
+|---|---|
+| `eval/dlg.json` | 考卷：36 句反諷／反串對話句 |
+| `eval/gold.json` | 金標：69 篇人工標註的 PTT 文章 |
+| `eval/ptt.json` | PTT 真人句 150 句，人工標註（綠 82／藍 68） |
+| `train/syn.json` | 訓練用生成句 600 句 |
+| `train/sarc600.json`、`train/taipei_mayor_stance_synthetic_600.jsonl` | 含修辭手法標記（直白、反諷、反串…）的生成語料 600 句 |
+| `train/ptt_clean_v3.jsonl` | 清理後的 PTT 句子 |
+| `teacher/posts2013.json` | 期中爬取的 PTT 非新聞文章 1943 篇，已排除金標用到的文章 |
+| `teacher/teacher_labels.json` | DeepSeek 老師標註的 1933 篇，跟期中標註的一致率 83% |
+| `corpus_build/` | 挑句、清理、標註過程的中間檔和腳本 |
+
+`annotation_tools/` 是人工標註和抽查用的網頁。
+
+## 試過的方法 `experiments/`
+格式是考卷／金標／生成句測試，都取 3 個 seed 的平均。
+
+| 方法 | 結果 | 結論 |
+|---|---|---|
+| bert-base（現行） | 0.80／0.66／0.56 | 採用 |
+| 再加 600 句生成句 | 0.77／0.61／0.79 | 生成句分數變高，但真實句子變差 |
+| 雙模型（分開判斷字面和反諷） | 0.64／0.46／0.89 | 遇到真實句子就失準 |
+| Qwen2.5-3B 加 LoRA | 0.66／0.60／0.52 | 資料太少，大模型反而背題 |
+| 1.5B／3B 不訓練直接考 | 0.42／0.67、0.33／0.48 | 看不懂反諷 |
+| 加文章標題當上下文 | 交叉驗證從 0.71 降到 0.65 | 沒幫助 |
+| 蒸餾：DeepSeek 標 1933 篇，再拿來訓練 bert | 0.80／0.63 | 學生沒學到老師的能力 |
+| DeepSeek 思考模式，用提示詞判斷 | 0.97／0.70 | 採用為雲端版 |
+
+`run1_baseline` 到 `run10` 是各次在 Colab 上跑的腳本，包括嵌入的資料和完整輸出 log。
+
+## 限制
+- 真人標註資料只有 150 句，分數會有幾個百分點的誤差。
+- 雲端版每次判斷都要呼叫付費 API，也要連網。
+- 生成語料是 LLM 產生的，句型比真實留言整齊。

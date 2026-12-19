@@ -1,0 +1,5 @@
+final_model/
+*.zip
+__pycache__/
+*.key
+.env

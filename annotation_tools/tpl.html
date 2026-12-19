@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>立場標註 200 則</title>
+<style>body{font-family:system-ui,"Microsoft JhengHei";max-width:860px;margin:20px auto;background:#1e1f22;color:#ddd}
+#bar{display:flex;gap:8px;align-items:center;margin-bottom:10px}#prog{flex:1}
+h2{color:#fff;font-size:20px}.meta{color:#999;font-size:13px}
+pre{white-space:pre-wrap;background:#2b2d31;padding:14px;border-radius:8px;max-height:55vh;overflow:auto;font:15px/1.6 inherit}
+.btns{display:flex;gap:10px;margin-top:12px}.btns button{flex:1;padding:16px;font-size:18px;border:0;border-radius:8px;cursor:pointer;color:#fff}
+.g{background:#2e8b57}.b{background:#2f5fd0}.n{background:#666}.u{background:#8a6d1d}.sel{outline:4px solid #fff}
+button.s{padding:6px 12px;background:#444;color:#fff;border:0;border-radius:6px;cursor:pointer}</style>
+<div id="bar"><button class="s" onclick="go(-1)">← 上一則</button><span id="pos"></span><progress id="prog" max="200"></progress><span id="cnt"></span><button class="s" onclick="go(1)">下一則 →</button><button class="s" onclick="exp()">匯出結果</button></div>
+<h2 id="t"></h2><div class="meta" id="m"></div><pre id="body"></pre>
+<div class="btns"><button class="g" onclick="lab('綠')">綠（1）</button><button class="b" onclick="lab('藍')">藍（2）</button><button class="n" onclick="lab('中立')">中立（3）</button><button class="u" onclick="lab('無法判定')">無法判定（4）</button></div>
+<p class="meta">點了會自動跳下一則，進度自動存在這個瀏覽器裡，關掉再開也還在。標完按「匯出結果」把檔案給姊姊。</p>
+<script>const D=__DATA__;let L=JSON.parse(localStorage.getItem('lab200')||'{}');let i=+(localStorage.getItem('lab200i')||0);
+function show(){const r=D[i];t.textContent=r.title;m.textContent=`${i+1}/${D.length}　${r.board}　${r.date}`;body.textContent=r.body;body.scrollTop=0;
+const n=Object.keys(L).length;prog.value=n;cnt.textContent=`已標 ${n}`;document.querySelectorAll('.btns button').forEach(b=>b.classList.toggle('sel',b.textContent.startsWith(L[r.bid]||'#')));localStorage.setItem('lab200i',i)}
+function lab(x){L[D[i].bid]=x;localStorage.setItem('lab200',JSON.stringify(L));if(i<D.length-1)i++;show()}
+function go(d){i=Math.max(0,Math.min(D.length-1,i+d));show()}
+function exp(){const o=D.filter(r=>L[r.bid]).map(r=>({bid:r.bid,title:r.title,label:L[r.bid]}));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,1)],{type:'application/json'}));a.download='human_200.json';a.click()}
+onkeydown=e=>{({'1':'綠','2':'藍','3':'中立','4':'無法判定'})[e.key]&&lab({'1':'綠','2':'藍','3':'中立','4':'無法判定'}[e.key]);e.key=='ArrowLeft'&&go(-1);e.key=='ArrowRight'&&go(1)};show()</script></html>

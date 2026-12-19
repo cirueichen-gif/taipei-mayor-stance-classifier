@@ -1,0 +1,14 @@
+{"k": "A_base", "seed": 1, "dlg": 0.806, "gold": 0.652}
+{"k": "E_teacher_all", "seed": 1, "dlg": 0.806, "gold": 0.623}
+{"k": "F_teacher_conf08", "seed": 1, "dlg": 0.861, "gold": 0.638}
+{"k": "G_teacher_only", "seed": 1, "dlg": 0.75, "gold": 0.623}
+{"k": "A_base", "seed": 2, "dlg": 0.75, "gold": 0.681}
+{"k": "E_teacher_all", "seed": 2, "dlg": 0.806, "gold": 0.638}
+{"k": "F_teacher_conf08", "seed": 2, "dlg": 0.833, "gold": 0.58}
+{"k": "G_teacher_only", "seed": 2, "dlg": 0.667, "gold": 0.623}
+{"k": "A_base", "seed": 3, "dlg": 0.833, "gold": 0.638}
+{"k": "E_teacher_all", "seed": 3, "dlg": 0.778, "gold": 0.638}
+{"k": "F_teacher_conf08", "seed": 3, "dlg": 0.833, "gold": 0.623}
+{"k": "G_teacher_only", "seed": 3, "dlg": 0.75, "gold": 0.638}
+AVG {"A_base": [0.796, 0.657], "E_teacher_all": [0.797, 0.633], "F_teacher_conf08": [0.842, 0.614], "G_teacher_only": [0.722, 0.628]}
+DONE

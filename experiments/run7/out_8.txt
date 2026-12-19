@@ -1,0 +1,12 @@
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+nan_steps 0
+nan_steps 0
+{"seed": 1, "A_base": [0.583, 0.652, 0.525], "B_direct": [0.694, 0.58, 0.833], "sec": 414}
+nan_steps 0
+nan_steps 0
+{"seed": 2, "A_base": [0.667, 0.551, 0.5], "B_direct": [0.639, 0.565, 0.875], "sec": 385}
+nan_steps 0
+nan_steps 0
+{"seed": 3, "A_base": [0.722, 0.594, 0.542], "B_direct": [0.778, 0.522, 0.792], "sec": 383}
+DONE

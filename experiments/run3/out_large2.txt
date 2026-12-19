@@ -1,0 +1,110 @@
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Creating session 'stance-large2'...
+[colab] Session READY (stance-large2). Executing run3/colab_large.py...
+ptt 76 syn 600 dlg 36 gold 69
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/690 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/19.0 [00:00<?, ?B/s]
+vocab.txt:   0%|          | 0.00/110k [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/269k [00:00<?, ?B/s]
+added_tokens.json:   0%|          | 0.00/2.00 [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/112 [00:00<?, ?B/s]
+pytorch_model.bin: reconstructing file:   0%|          |  0.00B / 1.31GB       
+pytorch_model.bin: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: hfl/chinese-roberta-wwm-ext-large
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+/tmp/ipykernel_1431/1223767451.py:25: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  sc=torch.cuda.amp.GradScaler();m.train()
+{"name": "roberta-large_PTT+合成", "seed": 1, "dlg": {"acc": 0.75, "mf1": 0.7450826121164438, "kappa": 0.5, "pred_green": 23, "n": 36}, "gold": {"acc": 0.6521739130434783, "mf1": 0.5490196078431372, "kappa": 0.11349036402569601, "pred_green": 55, "n": 69}, "dlg_pred": [0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1, 1]}
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: hfl/chinese-roberta-wwm-ext-large
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+/tmp/ipykernel_1431/1223767451.py:25: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  sc=torch.cuda.amp.GradScaler();m.train()
+{"name": "roberta-large_PTT+合成", "seed": 2, "dlg": {"acc": 0.6944444444444444, "mf1": 0.6824378508420208, "kappa": 0.38888888888888884, "pred_green": 25, "n": 36}, "gold": {"acc": 0.6231884057971014, "mf1": 0.49264705882352944, "kappa": 0.01320132013201325, "pred_green": 57, "n": 69}, "dlg_pred": [0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1, 1]}
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: hfl/chinese-roberta-wwm-ext-large
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+/tmp/ipykernel_1431/1223767451.py:25: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  sc=torch.cuda.amp.GradScaler();m.train()
+{"name": "roberta-large_PTT+合成", "seed": 3, "dlg": {"acc": 0.7777777777777778, "mf1": 0.7714285714285714, "kappa": 0.5555555555555556, "pred_green": 24, "n": 36}, "gold": {"acc": 0.6666666666666666, "mf1": 0.6009554940910233, "kappa": 0.20371299548419464, "pred_green": 50, "n": 69}, "dlg_pred": [0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1]}
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: hfl/chinese-roberta-wwm-ext-large
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+/tmp/ipykernel_1431/1223767451.py:25: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  sc=torch.cuda.amp.GradScaler();m.train()
+{"name": "roberta-large_只合成", "seed": 1, "dlg": {"acc": 0.6388888888888888, "mf1": 0.5847382431233363, "kappa": 0.2777777777777778, "pred_green": 31, "n": 36}, "gold": {"acc": 0.6956521739130435, "mf1": 0.48707964601769915, "kappa": 0.09039548022598876, "pred_green": 66, "n": 69}, "dlg_pred": [0, 1, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1]}
+=== SUMMARY ===
+roberta-large_PTT+合成     n=3 | 語意考卷 acc 0.741 mF1 0.733 | 金標 acc 0.647 mF1 0.548 κ 0.110
+roberta-large_只合成        n=1 | 語意考卷 acc 0.639 mF1 0.585 | 金標 acc 0.696 mF1 0.487 κ 0.090
+[colab] Stopping session 'stance-large2'...
+[colab] Session terminated.

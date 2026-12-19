@@ -1,0 +1,335 @@
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Creating session 'bd-run6'...
+[colab] Session READY (bd-run6). Executing colab_run6.py...
+ptt 150 syn 600 dlg 36 gold 69
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/701 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/174 [00:00<?, ?B/s]
+vocab.txt:   0%|          | 0.00/110k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/112 [00:00<?, ?B/s]
+pytorch_model.bin: reconstructing file:   0%|          |  0.00B /  409MB       
+pytorch_model.bin: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+model.safetensors: reconstructing file:   0%|          |  0.00B /  409MB       
+model.safetensors: downloading bytes:           |  0.00B            
+/tmp/ipykernel_961/1941278632.py:36: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sc.scale(loss).backward();sc.unscale_(opt);torch.nn.utils.clip_grad_norm_(m.parameters(),1.0);sc.step(opt);sc.update();sched.step();opt.zero_grad()
+{"name": "A_­ì³]©w", "seed": 1, "dlg": {"acc": 0.7777777777777778, "mf1": 0.7714285714285714, "kappa": 0.5555555555555556, "pred_green": 24, "n": 36}, "gold": {"acc": 0.6521739130434783, "mf1": 0.5117924528301887, "kappa": 0.06334841628959276, "pred_green": 59, "n": 69}, "probe": {"acc": 0.5555555555555556, "mf1": 0.55, "kappa": 0.10000000000000009, "pred_green": 4, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 0, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "A_­ì³]©w", "seed": 2, "dlg": {"acc": 0.8333333333333334, "mf1": 0.8285714285714285, "kappa": 0.6666666666666667, "pred_green": 24, "n": 36}, "gold": {"acc": 0.7101449275362319, "mf1": 0.6241830065359477, "kappa": 0.26124197002141336, "pred_green": 55, "n": 69}, "probe": {"acc": 0.6666666666666666, "mf1": 0.6666666666666666, "kappa": 0.3414634146341463, "pred_green": 5, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 1, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "A_­ì³]©w", "seed": 3, "dlg": {"acc": 0.8333333333333334, "mf1": 0.8285714285714285, "kappa": 0.6666666666666667, "pred_green": 24, "n": 36}, "gold": {"acc": 0.6521739130434783, "mf1": 0.5642105263157895, "kappa": 0.1366006256517205, "pred_green": 53, "n": 69}, "probe": {"acc": 0.5555555555555556, "mf1": 0.55, "kappa": 0.1428571428571429, "pred_green": 6, "n": 9}, "probe_pred": [1, 1, 0, 1, 0, 1, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+/tmp/ipykernel_961/1941278632.py:36: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sc.scale(loss).backward();sc.unscale_(opt);torch.nn.utils.clip_grad_norm_(m.parameters(),1.0);sc.step(opt);sc.update();sched.step();opt.zero_grad()
+{"name": "B_8½ü", "seed": 1, "dlg": {"acc": 0.75, "mf1": 0.7450826121164438, "kappa": 0.5, "pred_green": 23, "n": 36}, "gold": {"acc": 0.6376811594202898, "mf1": 0.521497919556172, "kappa": 0.06402604449267502, "pred_green": 56, "n": 69}, "probe": {"acc": 0.5555555555555556, "mf1": 0.55, "kappa": 0.10000000000000009, "pred_green": 4, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 0, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "B_8½ü", "seed": 2, "dlg": {"acc": 0.75, "mf1": 0.7333333333333334, "kappa": 0.5, "pred_green": 27, "n": 36}, "gold": {"acc": 0.6231884057971014, "mf1": 0.49264705882352944, "kappa": 0.01320132013201325, "pred_green": 57, "n": 69}, "probe": {"acc": 0.6666666666666666, "mf1": 0.6666666666666666, "kappa": 0.3414634146341463, "pred_green": 5, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 1, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "B_8½ü", "seed": 3, "dlg": {"acc": 0.7777777777777778, "mf1": 0.7714285714285714, "kappa": 0.5555555555555556, "pred_green": 24, "n": 36}, "gold": {"acc": 0.6376811594202898, "mf1": 0.5021645021645021, "kappa": 0.03792526491912995, "pred_green": 58, "n": 69}, "probe": {"acc": 0.5555555555555556, "mf1": 0.55, "kappa": 0.10000000000000009, "pred_green": 4, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 0, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "C_¯u¤Hx3", "seed": 1, "dlg": {"acc": 0.7777777777777778, "mf1": 0.7714285714285714, "kappa": 0.5555555555555556, "pred_green": 24, "n": 36}, "gold": {"acc": 0.6521739130434783, "mf1": 0.5490196078431372, "kappa": 0.11349036402569601, "pred_green": 55, "n": 69}, "probe": {"acc": 0.7777777777777778, "mf1": 0.775, "kappa": 0.55, "pred_green": 4, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 1, 0, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "C_¯u¤Hx3", "seed": 2, "dlg": {"acc": 0.7222222222222222, "mf1": 0.7077922077922079, "kappa": 0.4444444444444444, "pred_green": 26, "n": 36}, "gold": {"acc": 0.6811594202898551, "mf1": 0.5707013574660633, "kappa": 0.16501650165016502, "pred_green": 57, "n": 69}, "probe": {"acc": 0.6666666666666666, "mf1": 0.6666666666666666, "kappa": 0.3414634146341463, "pred_green": 5, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 1, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "C_¯u¤Hx3", "seed": 3, "dlg": {"acc": 0.8055555555555556, "mf1": 0.7979149959903769, "kappa": 0.6111111111111112, "pred_green": 25, "n": 36}, "gold": {"acc": 0.6521739130434783, "mf1": 0.5117924528301887, "kappa": 0.06334841628959276, "pred_green": 59, "n": 69}, "probe": {"acc": 0.5555555555555556, "mf1": 0.55, "kappa": 0.1428571428571429, "pred_green": 6, "n": 9}, "probe_pred": [1, 1, 0, 1, 0, 1, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "D_¯u¤Hx3_6½ü_¥­·Æ", "seed": 1, "dlg": {"acc": 0.7222222222222222, "mf1": 0.7142857142857142, "kappa": 0.4444444444444444, "pred_green": 24, "n": 36}, "gold": {"acc": 0.6811594202898551, "mf1": 0.5314814814814814, "kappa": 0.1164144353899883, "pred_green": 61, "n": 69}, "probe": {"acc": 0.8888888888888888, "mf1": 0.8888888888888888, "kappa": 0.7804878048780488, "pred_green": 5, "n": 9}, "probe_pred": [1, 0, 0, 1, 1, 1, 0, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "D_¯u¤Hx3_6½ü_¥­·Æ", "seed": 2, "dlg": {"acc": 0.75, "mf1": 0.7401764234161989, "kappa": 0.5, "pred_green": 25, "n": 36}, "gold": {"acc": 0.6956521739130435, "mf1": 0.5980582524271845, "kappa": 0.21378187737384702, "pred_green": 56, "n": 69}, "probe": {"acc": 0.7777777777777778, "mf1": 0.775, "kappa": 0.55, "pred_green": 4, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 1, 0, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "D_¯u¤Hx3_6½ü_¥­·Æ", "seed": 3, "dlg": {"acc": 0.8055555555555556, "mf1": 0.8041958041958042, "kappa": 0.6111111111111112, "pred_green": 21, "n": 36}, "gold": {"acc": 0.6376811594202898, "mf1": 0.5021645021645021, "kappa": 0.03792526491912995, "pred_green": 58, "n": 69}, "probe": {"acc": 0.6666666666666666, "mf1": 0.6666666666666666, "kappa": 0.3414634146341463, "pred_green": 5, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 1, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "E_¯u¤Hx5_3e-5_6½ü", "seed": 1, "dlg": {"acc": 0.7222222222222222, "mf1": 0.7142857142857142, "kappa": 0.4444444444444444, "pred_green": 24, "n": 36}, "gold": {"acc": 0.6811594202898551, "mf1": 0.5707013574660633, "kappa": 0.16501650165016502, "pred_green": 57, "n": 69}, "probe": {"acc": 0.7777777777777778, "mf1": 0.775, "kappa": 0.5714285714285714, "pred_green": 6, "n": 9}, "probe_pred": [1, 0, 0, 1, 1, 1, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+/tmp/ipykernel_961/1941278632.py:36: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sc.scale(loss).backward();sc.unscale_(opt);torch.nn.utils.clip_grad_norm_(m.parameters(),1.0);sc.step(opt);sc.update();sched.step();opt.zero_grad()
+{"name": "E_¯u¤Hx5_3e-5_6½ü", "seed": 2, "dlg": {"acc": 0.8055555555555556, "mf1": 0.7979149959903769, "kappa": 0.6111111111111112, "pred_green": 25, "n": 36}, "gold": {"acc": 0.6811594202898551, "mf1": 0.5866013071895425, "kappa": 0.18736616702355469, "pred_green": 55, "n": 69}, "probe": {"acc": 0.6666666666666666, "mf1": 0.6666666666666666, "kappa": 0.3414634146341463, "pred_green": 5, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 1, 1, 0, 1]}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ckiplab/bert-base-chinese
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+bert.pooler.dense.weight                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"name": "E_¯u¤Hx5_3e-5_6½ü", "seed": 3, "dlg": {"acc": 0.8333333333333334, "mf1": 0.8328173374613003, "kappa": 0.6666666666666667, "pred_green": 20, "n": 36}, "gold": {"acc": 0.6811594202898551, "mf1": 0.5707013574660633, "kappa": 0.16501650165016502, "pred_green": 57, "n": 69}, "probe": {"acc": 0.5555555555555556, "mf1": 0.55, "kappa": 0.10000000000000009, "pred_green": 4, "n": 9}, "probe_pred": [1, 0, 0, 1, 0, 0, 1, 0, 1]}
+=== SUMMARY ===
+A_­ì³]©w                  ¦Ò¨÷ 0.815 | ª÷¼Ð 0.671 mF1 0.567 | ¤â¼g9ÃD 5.33
+B_8½ü                   ¦Ò¨÷ 0.759 | ª÷¼Ð 0.633 mF1 0.505 | ¤â¼g9ÃD 5.33
+C_¯u¤Hx3                 ¦Ò¨÷ 0.769 | ª÷¼Ð 0.662 mF1 0.544 | ¤â¼g9ÃD 6.00
+D_¯u¤Hx3_6½ü_¥­·Æ           ¦Ò¨÷ 0.759 | ª÷¼Ð 0.671 mF1 0.544 | ¤â¼g9ÃD 7.00
+E_¯u¤Hx5_3e-5_6½ü         ¦Ò¨÷ 0.787 | ª÷¼Ð 0.681 mF1 0.576 | ¤â¼g9ÃD 6.00
+[colab] Stopping session 'bd-run6'...
+[colab] Session terminated.

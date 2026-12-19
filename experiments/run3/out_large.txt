@@ -1,0 +1,59 @@
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Creating session 'stance-large'...
+[colab] Session READY (stance-large). Executing run3/colab_large.py...
+[colab] Stopping session 'stance-large'...
+[colab] Session terminated.
+┌───────────────────── Traceback (most recent call last) ─────────────────────┐
+│ C:\Users\cirue\AppData\Roaming\uv\tools\google-colab-cli\Lib\site-packages\ │
+│ colab_cli\commands\run.py:416 in run_command                                │
+│                                                                             │
+│   413 │   try:                                                              │
+│   414 │   │   # Same /content prelude as `colab exec` for consistency.      │
+│   415 │   │   try:                                                          │
+│ > 416 │   │   │   runtime.execute_code(                                     │
+│   417 │   │   │   │   "import os; os.makedirs('/content', exist_ok=True); " │
+│   418 │   │   │   │   "os.chdir('/content')"                                │
+│   419 │   │   │   )                                                         │
+│                                                                             │
+│ C:\Users\cirue\AppData\Roaming\uv\tools\google-colab-cli\Lib\site-packages\ │
+│ colab_cli\runtime.py:259 in execute_code                                    │
+│                                                                             │
+│   256 │   │   │   │   │   │   if idx < len(outputs):                        │
+│   257 │   │   │   │   │   │   │   output_hook(outputs[idx])                 │
+│   258 │   │   │                                                             │
+│ > 259 │   │   │   reply = self._execute_streaming(code,                     │
+│       wrapped_output_hook, timeout)                                         │
+│   260 │   │   │   reply_content = reply["content"] if reply else {"status": │
+│       "error"}                                                              │
+│   261 │   │                                                                 │
+│   262 │   │   # If there's an error status but no error in outputs,         │
+│       synthesize one                                                        │
+│                                                                             │
+│ C:\Users\cirue\AppData\Roaming\uv\tools\google-colab-cli\Lib\site-packages\ │
+│ colab_cli\runtime.py:329 in _execute_streaming                              │
+│                                                                             │
+│   326 │   │   │   │   │   return msg                                        │
+│   327 │   │                                                                 │
+│   328 │   │   while True:                                                   │
+│ > 329 │   │   │   msg = next_message(client.get_iopub_msg, "output")        │
+│   330 │   │   │   output_hook(msg)                                          │
+│   331 │   │   │   if (                                                      │
+│   332 │   │   │   │   msg["header"]["msg_type"] == "status"                 │
+│                                                                             │
+│ C:\Users\cirue\AppData\Roaming\uv\tools\google-colab-cli\Lib\site-packages\ │
+│ colab_cli\runtime.py:305 in next_message                                    │
+│                                                                             │
+│   302 │   │   │   deadline = (time.monotonic() + timeout) if timeout is not │
+│       None else None                                                        │
+│   303 │   │   │   while True:                                               │
+│   304 │   │   │   │   if not client.connection_ready.is_set():              │
+│ > 305 │   │   │   │   │   raise RuntimeError("Connection was lost.")        │
+│   306 │   │   │   │   wait = _WAIT_SLICE_SEC                                │
+│   307 │   │   │   │   if deadline is not None:                              │
+│   308 │   │   │   │   │   left = deadline - time.monotonic()                │
+└─────────────────────────────────────────────────────────────────────────────┘
+RuntimeError: Connection was lost.

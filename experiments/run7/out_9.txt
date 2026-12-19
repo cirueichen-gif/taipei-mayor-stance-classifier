@@ -1,0 +1,3 @@
+{"model": "Qwen/Qwen2.5-1.5B-Instruct", "dlg": 0.417, "dlg_predGreen": "33/36", "gold": 0.667, "gold_predGreen": "66/69", "te600": 0.533, "te600_predGreen": "94/120", "te_sarc_only": 0.362, "te_plain_only": 0.694}
+{"model": "Qwen/Qwen2.5-3B-Instruct", "dlg": 0.333, "dlg_predGreen": "16/36", "gold": 0.478, "gold_predGreen": "25/69", "te600": 0.5, "te600_predGreen": "32/120", "te_sarc_only": 0.224, "te_plain_only": 0.758}
+DONE
