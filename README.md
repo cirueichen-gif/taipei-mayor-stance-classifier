@@ -71,3 +71,8 @@ python local/predict.py "沈伯洋真的超強，空降台北沒幾個月就把�
 - 真人標註資料只有 150 句，分數會有幾個百分點的誤差。
 - 雲端版每次判斷都要呼叫付費 API，也要連網。
 - 生成語料是 LLM 產生的，句型比真實留言整齊。
+
+## 授權
+- 程式碼（`cloud/`、`local/`、`annotation_tools/`、`experiments/` 內的腳本）採 MIT License，見 `LICENSE`。
+- `data/` 的語料整理自公開的 PTT 政黑板文章與留言，僅供學術研究與課堂作業使用；原文著作權屬原作者。
+- 金鑰不會放在 repo；雲端版請自行設定 `DEEPSEEK_API_KEY`。
