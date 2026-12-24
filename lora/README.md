@@ -53,7 +53,7 @@
 
 ## Adapter 權重（Releases）
 
-`adapter_model.safetensors` 為 165 MB，超過 GitHub 單檔 100 MB 限制，放在 GitHub Releases 的 `v2.0`：
+`adapter_model.safetensors` 為 165 MB，超過 GitHub 單檔 100 MB 限制，放在 [GitHub Releases v2.0](https://github.com/cirueichen-gif/taipei-mayor-stance-classifier/releases/tag/v2.0)：
 
 - `lora_adapter.zip`（156.6 MB，內含 `lora_adapter/`：`adapter_model.safetensors`、`adapter_config.json`、`tokenizer.json` 等）
 - SHA-256（zip）：`c226aa5ed112f6818826c086434dd716c056418ba7f4a1b417e9cdc048849beb`

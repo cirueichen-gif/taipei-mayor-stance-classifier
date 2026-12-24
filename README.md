@@ -12,7 +12,7 @@
 新增兩個資料夾：
 
 - `demo/`：本機「政黑立場小站」。預設用自己的本地 9B（Qwen3.5 9B + 政黑立場 LoRA），一鍵啟動並預載模型；推理前先從外接知識庫 `demo/entities.json`（19 筆人物、政黨、事件與別名）檢索命中詞條注入提示詞；保留「接 API」與小型 BERT 基準線模式。頁面可打開知識庫檢視、搜尋詞條，並列出每次命中的詞條。
-- `lora/`：Qwen3.5 9B 的 4-bit QLoRA 訓練包、1,200 筆訓練＋200 筆驗證資料、Colab 筆記本、合併與 GGUF 匯出腳本、完整評測結果。adapter 權重（165 MB）放在 [Releases](../../releases) 的 `v2.0`。
+- `lora/`：Qwen3.5 9B 的 4-bit QLoRA 訓練包、1,200 筆訓練＋200 筆驗證資料、Colab 筆記本、合併與 GGUF 匯出腳本、完整評測結果。adapter 權重（165 MB）放在 [Releases v2.0](https://github.com/cirueichen-gif/taipei-mayor-stance-classifier/releases/tag/v2.0)。
 
 | 版本 | 做法 | 反諷考卷 36 句 | 金標 69 篇 | PTT 真人 150 句 |
 |---|---|---|---|---|
