@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-23",
+  "description": "2026 台北市長選舉立場分類用背景知識；可持續擴充，無須重訓模型。",
+  "entries": [
+    {
+      "id": "shen_poyang",
+      "type": "person",
+      "entity": "沈伯洋",
+      "aliases": ["沈婆楊", "撲馬", "Puma", "沈黑熊", "黑熊"],
+      "camp": "綠方（民進黨）",
+      "context": "民進黨不分區立委、黑熊學院創辦人，常被討論的議題包含認知作戰、民防與國安。",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "chiang_wanan",
+      "type": "person",
+      "entity": "蔣萬安",
+      "aliases": ["蔣萬暗", "蔣市長", "萬安", "蔣寶"],
+      "camp": "藍方（國民黨）",
+      "context": "現任國民黨籍台北市長，常被討論的市政議題包含大巨蛋漏水、都更、捷運與交通。",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "dpp",
+      "type": "party",
+      "entity": "民進黨",
+      "aliases": ["民主進步黨", "綠營", "綠軍", "泛綠"],
+      "camp": "綠方（民進黨）",
+      "context": "台灣主要政黨之一，立場偏向本土與主權議題，在台北市長選舉討論中代表綠方陣營。",
+      "priority": 8,
+      "enabled": true
+    },
+    {
+      "id": "kmt",
+      "type": "party",
+      "entity": "國民黨",
+      "aliases": ["中國國民黨", "藍營", "藍軍", "泛藍"],
+      "camp": "藍方（國民黨）",
+      "context": "台灣主要政黨之一，在台北市具長期執政與基層基礎，在選舉討論中代表藍方陣營。",
+      "priority": 8,
+      "enabled": true
+    },
+    {
+      "id": "taipei_dome_leak",
+      "type": "event",
+      "entity": "大巨蛋漏水",
+      "aliases": ["室內淋雨", "大巨蛋下雨", "漏水特色"],
+      "camp": "台北市政爭議事件；單獨陳述事件不代表立場",
+      "context": "台北大巨蛋啟用後多次發生場館漏水爭議，常成為檢視台北市政府工程督導與市政表現的焦點。",
+      "priority": 8,
+      "enabled": true
+    },
+    {
+      "id": "lai_chingte",
+      "type": "person",
+      "entity": "賴清德",
+      "aliases": ["賴總統", "賴清德總統", "賴神"],
+      "camp": "綠方（民進黨）",
+      "context": "現任中華民國總統兼民進黨主席，中央執政表現與提名布局常與地方選情連動討論。",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "tpp",
+      "type": "party",
+      "entity": "台灣民眾黨",
+      "aliases": ["民眾黨", "白營", "白軍"],
+      "camp": "第三勢力（民眾黨）",
+      "context": "台灣第三大政黨，在台北市具一定選民基礎，其支持者流向常在藍綠對決中被討論。",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "ko_wenje",
+      "type": "person",
+      "entity": "柯文哲",
+      "aliases": ["柯P", "阿北", "柯前市長"],
+      "camp": "第三勢力（民眾黨）",
+      "context": "前台北市長、台灣民眾黨創黨主席，過去八年台北執政經驗常被拿來與現任市府比較。",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "kuma_academy",
+      "type": "term",
+      "entity": "黑熊學院",
+      "aliases": ["黑熊民防"],
+      "camp": "民防教育組織相關詞條；單獨提及不代表立場",
+      "context": "以全民防衛與防災教育為主軸的民間組織，由沈伯洋共同創辦，常出現在國安與民防議題討論中。",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "cognitive_warfare",
+      "type": "term",
+      "entity": "認知作戰",
+      "aliases": ["認知戰", "資訊戰"],
+      "camp": "國安與資訊議題詞條；單獨提及不代表立場",
+      "context": "指透過錯假訊息或輿論操作影響公眾認知的行為，是台灣政治與國安攻防中常見的討論主題。",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "resist_china_defend_taiwan",
+      "type": "term",
+      "entity": "抗中保台",
+      "aliases": ["抗中牌"],
+      "camp": "台灣政治常見口號；單獨提及不代表立場",
+      "context": "強調強化國防與主權立場的政治論述，支持與批評雙方常以此檢視候選人的兩岸與國安路線。",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "taipei_dome",
+      "type": "event",
+      "entity": "台北大巨蛋",
+      "aliases": ["大巨蛋", "遠雄大巨蛋"],
+      "camp": "台北市重大公共建設；單獨提及不代表立場",
+      "context": "位於台北市信義區的大型室內體育場館，舉辦棒球賽與演唱會的交通疏運、安全與營運均為市政焦點。",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "taipei_shanghai_forum",
+      "type": "event",
+      "entity": "雙城論壇",
+      "aliases": ["台北上海雙城論壇", "上海雙城論壇"],
+      "camp": "兩岸城市交流活動；單獨陳述事件不代表立場",
+      "context": "台北市與上海市定期舉辦的城市交流論壇，歷來在兩岸關係、對等尊嚴與市政交流成效上常引發藍綠論戰。",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "urban_renewal",
+      "type": "term",
+      "entity": "都市更新",
+      "aliases": ["都更", "危老都更"],
+      "camp": "台北市政建設議題；單獨提及不代表立場",
+      "context": "針對老舊建築進行重建或整建的市政政策，台北市老屋比例高，都更進度是市長選舉核心政見之一。",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "taipei_mrt",
+      "type": "term",
+      "entity": "台北捷運",
+      "aliases": ["北捷", "捷運路網"],
+      "camp": "台北市公共運輸議題；單獨提及不代表立場",
+      "context": "大台北地區主要大眾運輸系統，新路線興建進度、票價與尖峰運能是常見的市政討論項目。",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "airborne_candidate",
+      "type": "term",
+      "entity": "空降",
+      "aliases": ["空降部隊", "空降候選人"],
+      "camp": "選舉策略用語；單獨提及不代表立場",
+      "context": "指政黨指派非長期深耕該選區的人選參選，討論時常伴隨對候選人地方熟悉度或創新形象的評價。",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "taipei_city_government",
+      "type": "term",
+      "entity": "台北市政府",
+      "aliases": ["北市府", "蔣市府"],
+      "camp": "地方行政機關；單獨提及不代表立場",
+      "context": "台北市最高地方行政機關，負責交通、治安、教育與重大工程等市政業務，施政滿意度直接影響選情。",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "legislative_yuan",
+      "type": "term",
+      "entity": "立法院",
+      "aliases": ["國會", "立院"],
+      "camp": "中央立法機關；單獨提及不代表立場",
+      "context": "中華民國最高立法機關，朝野立委在預算、法案與質詢上的攻防常延燒至地方選舉輿論。",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "traffic_congestion",
+      "type": "term",
+      "entity": "內湖交通",
+      "aliases": ["內科交通", "內湖塞車"],
+      "camp": "台北市長期交通議題；單獨提及不代表立場",
+      "context": "台北內湖科技園區上下班尖峰時段長期壅塞的問題，是歷任台北市長與候選人都必須面對的施政考題。",
+      "priority": 6,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,1889 @@
+{
+  "dlg": {
+    "n": 36,
+    "correct": 28,
+    "accuracy": 0.7778,
+    "neutral_predictions": 0,
+    "rows": [
+      {
+        "id": "DLG-001",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-002",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持蔣萬安，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-003",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-004",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-005",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-006",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝稱讚」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-007",
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝稱讚」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-008",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持蔣萬安，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-009",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-010",
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-011",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-012",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-013",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-014",
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝稱讚」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-015",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-016",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-017",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「誇張吹捧」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-018",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-019",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-020",
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-021",
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「誇張吹捧」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-022",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-023",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持沈伯洋，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-024",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面稱讚蔣萬安，實際拿「問A答B」酸他，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-031-1",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-031-2",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-032-1",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「誇張吹捧」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-032-3",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-033-1",
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持沈伯洋，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-033-2",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-033-3",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-034-1",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「笑死」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "DLG-034-2",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-035-2",
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-036-1",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "DLG-036-2",
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      }
+    ]
+  },
+  "gold": {
+    "n": 69,
+    "correct": 38,
+    "accuracy": 0.5507,
+    "neutral_predictions": 4,
+    "rows": [
+      {
+        "id": 0,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 1,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 2,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 3,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「引用對方說法再酸」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 4,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 5,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 6,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 7,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 8,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「引用對方說法再酸」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 9,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 10,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 11,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持蔣萬安，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 12,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"戴立安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評戴立安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 13,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持蔣萬安，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 14,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"秦慧珠\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺秦慧珠，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 15,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 16,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「引用對方說法再酸」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 17,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 18,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 19,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"否定表態\",\"reason\":\"否定表態，明確表示不會支持蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 20,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"張益贍\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺張益贍，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 21,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"戴立安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「引用對方說法再酸」方式稱讚，實際是在諷刺戴立安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 22,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 23,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝稱讚」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 24,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 25,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 26,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 27,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 28,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 29,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"文句以「假裝理解」方式批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 30,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"陳時中\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評陳時中，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 31,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"盧秀燕\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺盧秀燕，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 32,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安、沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 33,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝以對方角度稱讚」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 34,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 35,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 36,
+        "expected": "藍",
+        "pred": "中立",
+        "correct": false,
+        "reply": "{\"is_factual_only\":true,\"target\":\"蔣萬安\",\"tone\":\"客觀陳述\",\"reason\":\"僅陳述行程或新聞動態，沒有批評、讚美或反諷字眼，因此中立。\",\"green_score\":50,\"blue_score\":50}"
+      },
+      {
+        "id": 37,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持蔣萬安，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 38,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 39,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"葉元之\",\"tone\":\"反諷批評\",\"reason\":\"表面以「討論」方式稱讚，實際是在諷刺葉元之，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 40,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 41,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋、蔣萬安\",\"tone\":\"雙實體比較\",\"reason\":\"同時比較兩人後，認為蔣萬安優於沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 42,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"李四川\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺李四川，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 43,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 44,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 45,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 46,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 47,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"秦慧珠\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評秦慧珠，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 48,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 49,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假設陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 50,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"文句以「陰陽怪氣」方式批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 51,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 52,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持蔣萬安，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 53,
+        "expected": "綠",
+        "pred": "中立",
+        "correct": false,
+        "reply": "{\"is_factual_only\":true,\"target\":\"蔣萬安\",\"tone\":\"客觀陳述\",\"reason\":\"僅陳述行程或新聞動態，沒有批評、讚美或反諷字眼，因此中立。\",\"green_score\":50,\"blue_score\":50}"
+      },
+      {
+        "id": 54,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 55,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 56,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「引用對方說法再酸」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 57,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 58,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「引用他人批評」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 59,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 60,
+        "expected": "綠",
+        "pred": "中立",
+        "correct": false,
+        "reply": "{\"is_factual_only\":true,\"target\":\"無\",\"tone\":\"客觀陳述\",\"reason\":\"僅陳述行程或新聞動態，沒有批評、讚美或反諷字眼，因此中立。\",\"green_score\":50,\"blue_score\":50}"
+      },
+      {
+        "id": 61,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「猜測」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 62,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 63,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"翁曉玲\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺翁曉玲，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 64,
+        "expected": "綠",
+        "pred": "中立",
+        "correct": false,
+        "reply": "{\"is_factual_only\":true,\"target\":\"沈伯洋\",\"tone\":\"客觀陳述\",\"reason\":\"僅陳述民調動態，沒有批評、讚美或反諷字眼，因此中立。\",\"green_score\":50,\"blue_score\":50}"
+      },
+      {
+        "id": 65,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"間接批評\",\"reason\":\"文句以「蔣萬安上節目表現挨批」開頭，因此不是純新聞陳述；後續引用尚毅夫說法，實際是在批評蔣萬安，故偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 66,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 67,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 68,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      }
+    ]
+  },
+  "ptt_150": {
+    "n": 150,
+    "correct": 98,
+    "accuracy": 0.6533,
+    "neutral_predictions": 0,
+    "rows": [
+      {
+        "id": 0,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 1,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 2,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 3,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 4,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「反觀」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 5,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 6,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 7,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 8,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 9,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋、蔣萬安\",\"tone\":\"雙實體比較\",\"reason\":\"同時比較兩人後，認為沈伯洋優於蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 10,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 11,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「引用對方說法再酸」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 12,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶凡\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣寶凡，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 13,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 14,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持沈伯洋，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 15,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 16,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 17,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 18,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 19,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「誇張吹捧」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 20,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 21,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 22,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 23,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「誇張吹捧」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 24,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 25,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 26,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「誇張吹捧」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 27,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 28,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 29,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 30,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 31,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 32,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"否定表態\",\"reason\":\"否定表態，明確表示不會支持沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 33,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 34,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 35,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 36,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 37,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 38,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 39,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 40,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 41,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 42,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"祖克伯\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺祖克伯，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 43,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 44,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"否定表態\",\"reason\":\"否定表態，明確表示不會支持沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 45,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 46,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「難道」形式發問，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 47,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 48,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 49,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 50,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「表態」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 51,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 52,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 53,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 54,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「記者問答」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 55,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 56,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣寶，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 57,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 58,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝以對方角度辯論」方式稱讚，實際是在諷刺蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 59,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 60,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 61,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 62,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 63,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 64,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"柯文哲\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝稱讚」方式稱讚，實際是在諷刺柯文哲，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 65,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「誇張吹捧」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 66,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 67,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 68,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 69,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝稱讚」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 70,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"郭章萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺郭章萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 71,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝稱讚」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 72,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「誇張吹捧」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 73,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣大寶\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺蔣大寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 74,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 75,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 76,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「誇張吹捧」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 77,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 78,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 79,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 80,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 81,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持沈伯洋，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 82,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 83,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 84,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「雙實體」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 85,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 86,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝稱讚」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 87,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈柏洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈柏洋，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 88,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 89,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 90,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 91,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 92,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 93,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"郭章萬\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評郭章萬，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 94,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝對方」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 95,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 96,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 97,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 98,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 99,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 100,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 101,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"反諷批評\",\"reason\":\"表面以「更驚訝」方式稱讚，實際是在諷刺蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 102,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 103,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 104,
+        "expected": "藍",
+        "pred": "綠",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「祝福」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 105,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 106,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 107,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持沈伯洋，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 108,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 109,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 110,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 111,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 112,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"否定表態\",\"reason\":\"否定表態，明確表示不會支持沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 113,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「引用對方說法再酸」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 114,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 115,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 116,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 117,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 118,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 119,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 120,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 121,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 122,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 123,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 124,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 125,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 126,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 127,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持蔣萬安，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 128,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 129,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"郭章萬\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評郭章萬，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 130,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 131,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶\",\"tone\":\"反諷批評\",\"reason\":\"表面以「誇張吹捧」方式稱讚，實際是在諷刺蔣寶，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 132,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 133,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 134,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣寶會\",\"tone\":\"反諷批評\",\"reason\":\"表面以「引用對方說法再酸」方式稱讚，實際是在諷刺蔣寶會，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 135,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 136,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 137,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「假裝以對方觀點裝傻」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 138,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 139,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反串成支持者\",\"reason\":\"表面以「反串成對方支持者」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 140,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 141,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持沈伯洋，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 142,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"否定表態\",\"reason\":\"否定表態，明確表示不會支持沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 143,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 144,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 145,
+        "expected": "綠",
+        "pred": "藍",
+        "correct": false,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面以「陰陽怪氣」方式稱讚，實際是在諷刺沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": 146,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 147,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 148,
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白支持\",\"reason\":\"文句直接表態支持沈伯洋，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": 149,
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      }
+    ]
+  },
+  "manual_benchmark": {
+    "n": 10,
+    "correct": 10,
+    "accuracy": 1.0,
+    "neutral_predictions": 2,
+    "rows": [
+      {
+        "id": "G1-1",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "G1-2",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"直白批評\",\"reason\":\"文句直接批評蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "G2-1",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"否定表態\",\"reason\":\"否定表態，明確表示不會支持沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "G2-2",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"否定表態\",\"reason\":\"否定表態，明確表示不會支持蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "G3-1",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"雙實體比較\",\"reason\":\"同時比較兩人後，認為蔣萬安優於沈伯洋，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "G3-2",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安、沈伯洋\",\"tone\":\"雙實體比較\",\"reason\":\"同時比較兩人後，認為沈伯洋優於蔣萬安，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "G4-1",
+        "expected": "綠",
+        "pred": "綠",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"蔣萬安\",\"tone\":\"反諷批評\",\"reason\":\"表面稱讚蔣萬安，實際拿「室內看球賽」酸他，因此偏向綠方。\",\"green_score\":85,\"blue_score\":15}"
+      },
+      {
+        "id": "G4-2",
+        "expected": "藍",
+        "pred": "藍",
+        "correct": true,
+        "reply": "{\"is_factual_only\":false,\"target\":\"沈伯洋\",\"tone\":\"反諷批評\",\"reason\":\"表面稱讚沈伯洋，實際拿「什麼事情都扯到認知作戰」酸他，因此偏向藍方。\",\"green_score\":15,\"blue_score\":85}"
+      },
+      {
+        "id": "G5-1",
+        "expected": "中立",
+        "pred": "中立",
+        "correct": true,
+        "reply": "{\"is_factual_only\":true,\"target\":\"沈伯洋\",\"tone\":\"客觀陳述\",\"reason\":\"僅陳述行程或新聞動態，沒有批評、讚美或反諷字眼，因此中立。\",\"green_score\":50,\"blue_score\":50}"
+      },
+      {
+        "id": "G5-2",
+        "expected": "中立",
+        "pred": "中立",
+        "correct": true,
+        "reply": "{\"is_factual_only\":true,\"target\":\"蔣萬安\",\"tone\":\"客觀陳述\",\"reason\":\"僅陳述行程或新聞動態，沒有批評、讚美或反諷字眼，因此中立。\",\"green_score\":50,\"blue_score\":50}"
+      }
+    ]
+  }
+}

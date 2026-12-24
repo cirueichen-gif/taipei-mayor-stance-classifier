@@ -1,0 +1,82 @@
+{
+  "system_prompt_sha256": "ead1efca8cc248663f0367d089032284e5f0cd8732e3f29a7c47036faa831a26",
+  "seed": 42,
+  "train": 1200,
+  "dev": 200,
+  "train_ratio": {
+    "sarcasm": 0.3,
+    "neutral": 0.2,
+    "direct": 0.3,
+    "negation_compare": 0.2
+  },
+  "train_by_category": {
+    "sarcasm": 360,
+    "neutral": 240,
+    "direct": 360,
+    "negation_compare": 240
+  },
+  "train_by_subtype": {
+    "反諷／反串": 360,
+    "純新聞／行程": 170,
+    "挺沈": 90,
+    "無關句": 70,
+    "罵蔣": 90,
+    "否定蔣": 60,
+    "罵沈": 90,
+    "否定沈": 60,
+    "雙實體比較藍": 60,
+    "挺蔣": 90,
+    "雙實體比較綠": 60
+  },
+  "train_by_label": {
+    "綠": 480,
+    "中立": 240,
+    "藍": 480
+  },
+  "train_by_tone": {
+    "反諷批評": 325,
+    "客觀陳述": 170,
+    "直白支持": 180,
+    "無關句": 70,
+    "直白批評": 180,
+    "否定表態": 120,
+    "雙實體比較": 120,
+    "反串成支持者": 35
+  },
+  "dev_by_category": {
+    "sarcasm": 60,
+    "negation_compare": 40,
+    "neutral": 40,
+    "direct": 60
+  },
+  "dev_by_subtype": {
+    "反諷／反串": 60,
+    "雙實體比較綠": 10,
+    "雙實體比較藍": 10,
+    "純新聞／行程": 30,
+    "挺沈": 15,
+    "挺蔣": 15,
+    "否定蔣": 10,
+    "無關句": 10,
+    "否定沈": 10,
+    "罵蔣": 15,
+    "罵沈": 15
+  },
+  "dev_by_label": {
+    "綠": 80,
+    "藍": 80,
+    "中立": 40
+  },
+  "external_eval": {
+    "dlg": 36,
+    "gold": 69,
+    "ptt": 150,
+    "manual_benchmark": 10
+  },
+  "leak_overlap": {
+    "train_test": [],
+    "dev_test": [],
+    "train_dev": []
+  },
+  "format": "ChatML messages; assistant JSON has is_factual_only/target/tone/reason/green_score/blue_score"
+}

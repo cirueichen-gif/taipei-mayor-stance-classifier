@@ -1,0 +1,16 @@
+{
+  "base_model": "Qwen/Qwen3.5-9B",
+  "gpu": "Tesla T4",
+  "gpu_gb": 15.64,
+  "train_examples": 1200,
+  "dev_examples": 200,
+  "skipped_train": 0,
+  "skipped_dev": 0,
+  "epochs": 3.0,
+  "max_length": 1536,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "train_runtime_sec": 20652.5,
+  "train_loss": 0.027414345650144646,
+  "system_prompt_sha256": "ead1efca8cc248663f0367d089032284e5f0cd8732e3f29a7c47036faa831a26"
+}

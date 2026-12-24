@@ -1,0 +1,2400 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>政黑立場小站</title>
+  <link rel="icon" href="/favicon.ico">
+  <style>
+    :root {
+      --bg: #f3efe6;
+      --paper: #fffdf8;
+      --ink: #192427;
+      --muted: #687579;
+      --line: rgba(25, 36, 39, 0.11);
+      --green: #0f755a;
+      --green-rgb: 15, 117, 90;
+      --blue: #2c5ed8;
+      --blue-rgb: 44, 94, 216;
+      --serif: "Noto Serif TC", "Source Han Serif TC", "Songti TC", "MingLiU", serif;
+      --sans: "Noto Sans TC", "Microsoft JhengHei UI", "Microsoft JhengHei", system-ui, sans-serif;
+      --shadow: 0 26px 64px -36px rgba(22, 43, 48, 0.36);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      background:
+        radial-gradient(900px 560px at 6% -8%, rgba(15, 117, 90, 0.14), transparent 64%),
+        radial-gradient(920px 620px at 98% 8%, rgba(44, 94, 216, 0.13), transparent 66%),
+        var(--bg);
+    }
+    button, textarea { font-family: inherit; }
+    button { -webkit-tap-highlight-color: transparent; }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+
+    .shell {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 26px 0 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.05em;
+    }
+    .brand-mark {
+      position: relative;
+      width: 29px;
+      height: 29px;
+      flex: none;
+    }
+    .brand-mark i {
+      position: absolute;
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      top: 4px;
+    }
+    .brand-mark i:first-child { left: 1px; background: var(--green); }
+    .brand-mark i:last-child { right: 1px; background: var(--blue); mix-blend-mode: multiply; }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 253, 248, 0.55);
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .status .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #c28a36;
+      box-shadow: 0 0 0 3px rgba(194, 138, 54, 0.14);
+    }
+    .status.ok .dot {
+      background: #16825f;
+      box-shadow: 0 0 0 3px rgba(22, 130, 95, 0.15);
+    }
+
+    .hero { padding: 46px 0 34px; max-width: 780px; }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+    }
+    .eyebrow .sep {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #9ba5a3;
+    }
+    h1 {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 800;
+      font-size: clamp(46px, 6.2vw, 72px);
+      line-height: 1.15;
+      letter-spacing: -0.045em;
+    }
+    h1 em {
+      position: relative;
+      font-style: normal;
+      color: var(--green);
+      display: inline-block;
+      isolation: isolate;
+    }
+    h1 em::after {
+      content: "";
+      position: absolute;
+      left: -2px;
+      right: -4px;
+      bottom: 3px;
+      height: 11px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, rgba(15, 117, 90, 0.24), rgba(44, 94, 216, 0.2));
+      z-index: -1;
+      transform: rotate(-1.2deg);
+    }
+    .lede {
+      margin: 18px 0 0;
+      color: #425357;
+      font-size: 16px;
+      line-height: 1.85;
+      max-width: 620px;
+    }
+
+    .modebar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-bottom: 14px;
+    }
+    .mode-tabs {
+      display: inline-flex;
+      gap: 3px;
+      padding: 4px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: rgba(255, 253, 248, 0.68);
+      box-shadow: 0 8px 22px -20px rgba(25, 36, 39, 0.5);
+    }
+    .mode-tab {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border: 0;
+      border-radius: 11px;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.4;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .mode-tab small {
+      color: inherit;
+      font-size: 10.5px;
+      font-weight: 400;
+      opacity: 0.75;
+      white-space: nowrap;
+    }
+    .mode-tab:hover:not(.active) { color: var(--ink); }
+    .mode-tab.active {
+      background: var(--ink);
+      color: #fffaf0;
+      box-shadow: 0 8px 18px -14px rgba(25, 36, 39, 0.7);
+    }
+    .mode-note {
+      margin: 0;
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.65;
+    }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+    .card {
+      position: relative;
+      border-radius: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      background: var(--paper);
+      box-shadow: var(--shadow), 0 0 0 1px rgba(25, 36, 39, 0.045);
+      padding: 28px;
+      min-width: 0;
+    }
+    .input-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .kicker {
+      margin: 0 0 5px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.19em;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    .mini-pill {
+      flex: none;
+      padding: 5px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.4;
+      white-space: nowrap;
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .editor-wrap {
+      margin-top: 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fff;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .editor-wrap:focus-within {
+      border-color: rgba(25, 36, 39, 0.34);
+      box-shadow: 0 0 0 4px rgba(25, 36, 39, 0.045);
+    }
+    textarea {
+      display: block;
+      width: 100%;
+      min-height: 190px;
+      height: 190px;
+      margin: 0;
+      padding: 17px 17px 7px;
+      border: 0;
+      outline: 0;
+      resize: vertical;
+      background: transparent;
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1.75;
+      letter-spacing: 0.01em;
+    }
+    textarea::placeholder { color: #a5adaa; }
+    .editor-foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 7px 15px 12px;
+      color: #8b9695;
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .api-box {
+      display: grid;
+      gap: 10px;
+      margin-top: 16px;
+      padding: 13px 13px 12px;
+      border: 1px solid rgba(44, 94, 216, 0.18);
+      border-radius: 16px;
+      background: linear-gradient(160deg, rgba(244, 247, 254, 0.94), rgba(249, 251, 255, 0.72));
+    }
+    .llm-box {
+      border-color: rgba(15, 117, 90, 0.18);
+      background: linear-gradient(160deg, rgba(242, 250, 246, 0.94), rgba(248, 252, 249, 0.72));
+    }
+    .llm-box .api-dot {
+      background: #c28a36;
+      box-shadow: 0 0 0 3px rgba(194, 138, 54, 0.12);
+    }
+    .llm-box .api-dot.ready {
+      background: var(--green);
+      box-shadow: 0 0 0 3px rgba(15, 117, 90, 0.12);
+    }
+    .llm-box .api-dot.offline {
+      background: #9aa3a1;
+      box-shadow: 0 0 0 3px rgba(154, 163, 161, 0.14);
+    }
+    .llm-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 5px 12px;
+      color: #48645c;
+      font-size: 11px;
+      line-height: 1.5;
+    }
+    .llm-meta strong {
+      color: var(--green);
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .api-box-head {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: #2e466c;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      line-height: 1.5;
+    }
+    .api-dot {
+      width: 7px;
+      height: 7px;
+      flex: none;
+      border-radius: 50%;
+      background: var(--blue);
+      box-shadow: 0 0 0 3px rgba(44, 94, 216, 0.11);
+    }
+    .api-safe {
+      margin-left: auto;
+      color: #6b7e97;
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0;
+      white-space: nowrap;
+    }
+    .api-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 8px;
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+      color: #53677d;
+      font-size: 10.5px;
+      line-height: 1.5;
+    }
+    .field > span {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .field input, .field select {
+      width: 100%;
+      min-width: 0;
+      height: 35px;
+      padding: 0 9px;
+      border: 1px solid rgba(25, 36, 39, 0.13);
+      border-radius: 9px;
+      outline: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .field input:focus, .field select:focus {
+      border-color: rgba(44, 94, 216, 0.56);
+      box-shadow: 0 0 0 3px rgba(44, 94, 216, 0.09);
+    }
+    .field input::placeholder { color: #a5adaa; }
+    .key-wrap { position: relative; }
+    .key-wrap input { padding-right: 50px; }
+    .key-toggle {
+      position: absolute;
+      top: 3px;
+      right: 3px;
+      bottom: 3px;
+      padding: 0 8px;
+      border: 0;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--blue);
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .key-toggle:hover { background: rgba(44, 94, 216, 0.07); }
+    .check-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 5px 7px;
+      color: #40546a;
+      font-size: 11.5px;
+      line-height: 1.5;
+      cursor: pointer;
+    }
+    .check-row input {
+      width: 14px;
+      height: 14px;
+      margin: 0;
+      flex: none;
+      accent-color: var(--blue);
+    }
+    .check-row small {
+      color: #7b8b9d;
+      font-size: 10px;
+    }
+    .api-hint {
+      margin: 0;
+      color: #687b91;
+      font-size: 10.5px;
+      line-height: 1.65;
+    }
+
+    .axis {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px 18px;
+      margin-top: 14px;
+      color: #4e5f62;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+    .axis-item { display: inline-flex; align-items: center; gap: 7px; }
+    .axis-item b {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex: none;
+    }
+    .axis-item.green b { background: var(--green); }
+    .axis-item.blue b { background: var(--blue); }
+
+    .samples { margin-top: 20px; }
+    .samples > p {
+      margin: 0 0 9px;
+      color: var(--muted);
+      font-size: 11.5px;
+      letter-spacing: 0.03em;
+    }
+    .chips {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .chip {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      min-width: 0;
+      padding: 9px 10px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+      color: #405155;
+      font-size: 12px;
+      line-height: 1.5;
+      text-align: left;
+      cursor: pointer;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .chip:hover {
+      transform: translateY(-1px);
+      border-color: rgba(25, 36, 39, 0.26);
+      box-shadow: 0 8px 18px -14px rgba(25, 36, 39, 0.45);
+    }
+    .chip:active { transform: translateY(0); }
+    .chip-tag {
+      flex: none;
+      margin-top: 1px;
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: #f2eee5;
+      color: #6a6458;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .chip-text {
+      display: -webkit-box;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+    }
+
+    .go {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      width: 100%;
+      margin-top: 18px;
+      padding: 15px 18px;
+      border: 0;
+      border-radius: 15px;
+      background: var(--ink);
+      color: #fffaf0;
+      font-size: 15.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .go:hover:not(:disabled) {
+      background: #273a3e;
+      transform: translateY(-1px);
+      box-shadow: 0 16px 26px -20px rgba(25, 36, 39, 0.8);
+    }
+    .go:active:not(:disabled) { transform: translateY(0); }
+    .go:disabled { opacity: 0.55; cursor: wait; }
+    .go .arrow {
+      display: grid;
+      place-items: center;
+      width: 27px;
+      height: 27px;
+      border-radius: 50%;
+      background: rgba(255, 250, 240, 0.13);
+      font-size: 15px;
+      line-height: 1;
+    }
+    .error {
+      margin: 11px 2px 0;
+      color: #9d3d31;
+      font-size: 12.5px;
+      line-height: 1.6;
+    }
+    .input-tip {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.75;
+    }
+    .input-tip .tip-mark {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 17px;
+      height: 17px;
+      margin-top: 1px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: #758281;
+      font-family: Georgia, serif;
+      font-size: 10px;
+      font-style: italic;
+      line-height: 1;
+    }
+    .input-tip p { margin: 0; }
+    .input-tip b { color: #405155; }
+
+    .result-card {
+      background: linear-gradient(155deg, #fffdf8 0%, #fbf9f2 100%);
+      transition: background 0.45s ease;
+      overflow: hidden;
+    }
+    .result-card[data-winner="green"] {
+      background: linear-gradient(155deg, #fffdf8 0%, #f2faf6 64%, #edf6f1 100%);
+    }
+    .result-card[data-winner="blue"] {
+      background: linear-gradient(155deg, #fffdf8 0%, #f3f6fd 64%, #edf2fb 100%);
+    }
+    .state { min-height: 588px; }
+    .state.empty, .state.loading {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 22px;
+    }
+
+    .oracle {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 214px;
+      height: 214px;
+      margin-bottom: 28px;
+    }
+    .oracle::before {
+      content: "";
+      position: absolute;
+      inset: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(15, 117, 90, 0.2), rgba(44, 94, 216, 0.2));
+      filter: blur(22px);
+    }
+    .ring { position: absolute; border-radius: 50%; }
+    .ring.r1 {
+      inset: 0;
+      border: 1px dashed rgba(25, 36, 39, 0.16);
+      animation: spin 40s linear infinite;
+    }
+    .ring.r2 {
+      inset: 22px;
+      border: 1px solid rgba(15, 117, 90, 0.22);
+    }
+    .ring.r3 {
+      inset: 45px;
+      border: 1px solid rgba(44, 94, 216, 0.22);
+      background: radial-gradient(circle at 35% 28%, #ffffff, #f4f3ec);
+      box-shadow: inset 0 0 30px rgba(25, 36, 39, 0.035);
+    }
+    .ring.r1::before, .ring.r1::after {
+      content: "";
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+    .ring.r1::before { top: 26px; right: 26px; background: var(--green); }
+    .ring.r1::after { bottom: 26px; left: 26px; background: var(--blue); }
+    .core {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--serif);
+      font-size: 37px;
+      font-weight: 800;
+      line-height: 1;
+    }
+    .core-g { color: var(--green); }
+    .core-b { color: var(--blue); }
+    .core-slash {
+      width: 1.5px;
+      height: 29px;
+      border-radius: 2px;
+      background: rgba(25, 36, 39, 0.26);
+      transform: rotate(16deg);
+    }
+    .state.empty h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 24px;
+      letter-spacing: -0.02em;
+    }
+    .state.empty p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.8;
+    }
+
+    .wave {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      height: 62px;
+      margin-bottom: 26px;
+    }
+    .wave span {
+      width: 5px;
+      height: 42px;
+      border-radius: 99px;
+      background: linear-gradient(to top, var(--green), var(--blue));
+      animation: wave 1.05s ease-in-out infinite;
+      transform-origin: center;
+    }
+    .wave span:nth-child(1), .wave span:nth-child(9) { animation-delay: -0.15s; height: 18px; }
+    .wave span:nth-child(2), .wave span:nth-child(8) { animation-delay: -0.4s; height: 28px; }
+    .wave span:nth-child(3), .wave span:nth-child(7) { animation-delay: -0.25s; height: 38px; }
+    .wave span:nth-child(4), .wave span:nth-child(6) { animation-delay: -0.55s; height: 48px; }
+    .wave span:nth-child(5) { animation-delay: -0.35s; height: 58px; }
+    .state.loading h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 23px;
+      letter-spacing: -0.02em;
+    }
+    .state.loading p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .state.result {
+      --win-rgb: var(--green-rgb);
+      --opp-rgb: var(--blue-rgb);
+      padding: 2px 2px 3px;
+    }
+    .result-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .source-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+    .source-tag i {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgb(var(--win-rgb));
+    }
+    .verdict-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .verdict .small {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--muted);
+      font-size: 12.5px;
+      letter-spacing: 0.08em;
+    }
+    #verdict-label {
+      display: block;
+      white-space: nowrap;
+      font-family: var(--serif);
+      font-weight: 800;
+      font-size: clamp(64px, 7vw, 86px);
+      line-height: 1;
+      letter-spacing: -0.045em;
+      color: rgb(var(--win-rgb));
+      text-shadow: 0 14px 34px rgba(var(--win-rgb), 0.14);
+    }
+    #verdict-label.neutral {
+      font-size: clamp(50px, 5.6vw, 68px);
+      letter-spacing: 0.02em;
+    }
+    .confidence {
+      padding-bottom: 5px;
+      text-align: right;
+      flex: none;
+    }
+    .confidence .label {
+      display: block;
+      color: var(--muted);
+      font-size: 11.5px;
+    }
+    .confidence strong {
+      display: block;
+      margin-top: 1px;
+      color: var(--ink);
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.03em;
+    }
+    .confidence small {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.5;
+    }
+    .bars {
+      display: grid;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .prob-row {
+      display: grid;
+      grid-template-columns: 42px minmax(0, 1fr) 44px;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .prob-name { white-space: nowrap; }
+    .bar-track {
+      height: 8px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: rgba(25, 36, 39, 0.065);
+    }
+    .bar-fill {
+      width: 0;
+      height: 100%;
+      border-radius: inherit;
+      transition: width 0.7s cubic-bezier(0.22, 0.8, 0.26, 1);
+    }
+    .prob-row.green .bar-fill { background: var(--green); }
+    .prob-row.blue .bar-fill { background: var(--blue); }
+    .prob-pct {
+      color: #536165;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .prob-row.win { color: rgb(var(--win-rgb)); font-weight: 700; }
+    .prob-row.win .bar-fill { box-shadow: 0 0 0 1px rgba(var(--win-rgb), 0.12); }
+    .prob-row.win .prob-pct { color: rgb(var(--win-rgb)); }
+
+    .plain-verdict {
+      margin: 18px 0 0;
+      padding: 1px 0 1px 13px;
+      border-left: 3px solid rgb(var(--win-rgb));
+      color: #334549;
+      font-size: 14.5px;
+      line-height: 1.75;
+    }
+    .plain-verdict strong { color: rgb(var(--win-rgb)); }
+    .caveat {
+      display: flex;
+      gap: 8px;
+      margin-top: 13px;
+      padding: 10px 12px;
+      border: 1px solid #ead9b5;
+      border-radius: 12px;
+      background: #fff6e3;
+      color: #72521d;
+      font-size: 12px;
+      line-height: 1.65;
+    }
+    .caveat b { flex: none; }
+
+    .divider {
+      height: 1px;
+      margin: 21px 0 19px;
+      background: var(--line);
+    }
+    .explain-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .explain-head h3 {
+      margin: 0;
+      font-size: 18.5px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    .explain-summary {
+      margin: 11px 0 13px;
+      color: #33464a;
+      font-size: 14px;
+      line-height: 1.85;
+    }
+    .sum-token {
+      color: rgb(var(--win-rgb));
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .api-reason {
+      margin: 13px 0 0;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.68);
+      color: #2f4145;
+      font-size: 15px;
+      line-height: 1.9;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    .forces {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+      margin-bottom: 13px;
+    }
+    .force-col {
+      min-width: 0;
+      padding: 10px 11px;
+      border: 1px solid rgba(var(--win-rgb), 0.13);
+      border-radius: 13px;
+      background: rgba(var(--win-rgb), 0.045);
+    }
+    .force-col.neg {
+      border-color: rgba(var(--opp-rgb), 0.13);
+      background: rgba(var(--opp-rgb), 0.045);
+    }
+    .force-label {
+      display: block;
+      margin-bottom: 7px;
+      color: rgb(var(--win-rgb));
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .force-col.neg .force-label { color: rgb(var(--opp-rgb)); }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tag {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 4px;
+      max-width: 100%;
+      padding: 3px 6px;
+      border: 1px solid rgba(var(--win-rgb), 0.15);
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.58);
+      color: rgb(var(--win-rgb));
+      font-size: 11.5px;
+      line-height: 1.55;
+    }
+    .force-col.neg .tag {
+      border-color: rgba(var(--opp-rgb), 0.15);
+      color: rgb(var(--opp-rgb));
+    }
+    .tag b { font-weight: 700; }
+    .tag i {
+      color: inherit;
+      font-style: normal;
+      font-size: 10px;
+      opacity: 0.7;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .muted-tag {
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.75;
+    }
+
+    .heat-wrap {
+      padding: 13px 14px 11px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.68);
+    }
+    .heat-title {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+    }
+    .heatmap {
+      color: #29373a;
+      font-size: 18px;
+      line-height: 1.95;
+      letter-spacing: 0.015em;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      padding: 1px;
+    }
+    .heatmap .tok {
+      border-radius: 4px;
+      padding: 2px 0;
+      transition: background 0.25s ease;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px 12px;
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 10.5px;
+      line-height: 1.6;
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 4px; }
+    .legend i {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 3px;
+      flex: none;
+    }
+    .legend .dot-pos { background: rgb(var(--win-rgb)); opacity: 0.72; }
+    .legend .dot-neg { background: rgb(var(--opp-rgb)); opacity: 0.72; }
+    .legend .grow { margin-left: auto; }
+    .note {
+      margin: 10px 2px 0;
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.65;
+    }
+    .result-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 15px;
+    }
+    .ghost {
+      padding: 8px 13px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: transparent;
+      color: #46585b;
+      font-size: 12px;
+      cursor: pointer;
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+    .ghost:hover { background: rgba(255, 255, 255, 0.72); border-color: rgba(25, 36, 39, 0.24); }
+
+    .about {
+      margin-top: 20px;
+      padding: 0 20px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 253, 248, 0.58);
+      color: #4b5c5f;
+      font-size: 13px;
+      line-height: 1.85;
+    }
+    .about summary {
+      padding: 15px 0;
+      color: #2b3c40;
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .about summary::-webkit-details-marker { display: none; }
+    .about summary::before {
+      content: "+";
+      display: grid;
+      place-items: center;
+      width: 20px;
+      height: 20px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.55);
+    }
+    .about[open] summary::before { content: "−"; }
+    .about-body { padding: 0 0 18px 30px; }
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 9px;
+      margin-bottom: 13px;
+    }
+    .fact {
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.52);
+    }
+    .fact span {
+      display: block;
+      color: var(--muted);
+      font-size: 10.5px;
+      line-height: 1.5;
+    }
+    .fact strong {
+      display: block;
+      margin-top: 2px;
+      color: var(--ink);
+      font-size: 19px;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.3;
+    }
+    .about-body p { margin: 0 0 8px; }
+    .about-body p:last-child { margin-bottom: 0; }
+    .about-body b { color: #2e4044; }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin: 19px 4px 34px;
+      color: #7a8788;
+      font-size: 11px;
+      line-height: 1.6;
+    }
+    .shutdown {
+      padding: 0;
+      border: 0;
+      border-bottom: 1px solid rgba(122, 135, 136, 0.5);
+      background: transparent;
+      color: #657476;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .shutdown:hover { color: var(--ink); border-bottom-color: var(--ink); }
+
+    .goodbye {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: rgba(243, 239, 230, 0.95);
+      backdrop-filter: blur(10px);
+      text-align: center;
+    }
+    .goodbye-inner { max-width: 380px; }
+    .goodbye-mark {
+      width: 44px;
+      height: 44px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--green), var(--blue));
+      opacity: 0.82;
+    }
+    .goodbye h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .goodbye p {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.85;
+    }
+
+    .kb-panel {
+      margin: 0 0 14px;
+      padding: 12px 16px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255, 253, 248, 0.62);
+    }
+    .kb-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+    }
+    .kb-info {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .kb-tag {
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(15, 117, 90, 0.12);
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .kb-info strong { color: var(--ink); font-size: 13px; }
+    .kb-meta { font-variant-numeric: tabular-nums; }
+    .kb-open { padding: 7px 14px; }
+    .kb-hint {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.65;
+    }
+    .kb-hits { margin-top: 6px; color: #3f5458; }
+    .kb-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      background: rgba(18, 30, 32, 0.46);
+      backdrop-filter: blur(3px);
+    }
+    .kb-sheet {
+      display: flex;
+      flex-direction: column;
+      width: min(880px, 100%);
+      max-height: 86vh;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--paper);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .kb-sheet-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 22px 12px;
+    }
+    .kb-sheet-head h2 {
+      margin: 4px 0 0;
+      font-family: var(--serif);
+      font-size: 23px;
+      letter-spacing: -0.02em;
+    }
+    .kb-sheet-head h2 span {
+      margin-left: 6px;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+    .kb-modal-sub {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.65;
+    }
+    .kb-tools {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 0 22px 12px;
+    }
+    .kb-tools input {
+      flex: 1;
+      min-width: 0;
+      padding: 9px 12px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13px;
+      outline: none;
+    }
+    .kb-tools input:focus { border-color: rgba(44, 94, 216, 0.5); }
+    .kb-tools span {
+      flex: none;
+      color: var(--muted);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .kb-list {
+      display: grid;
+      gap: 10px;
+      padding: 0 22px 22px;
+      overflow: auto;
+    }
+    .kb-item {
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.56);
+    }
+    .kb-item-top {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .kb-item-top b { color: var(--ink); font-size: 15px; }
+    .kb-pill {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(25, 36, 39, 0.07);
+      color: #394c50;
+    }
+    .kb-pill.green { background: rgba(15, 117, 90, 0.13); color: var(--green); }
+    .kb-pill.blue { background: rgba(44, 94, 216, 0.12); color: var(--blue); }
+    .kb-item-prio {
+      margin-left: auto;
+      color: var(--muted);
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+    }
+    .kb-item p {
+      margin: 6px 0 0;
+      color: #47595c;
+      font-size: 12.5px;
+      line-height: 1.7;
+    }
+    .kb-item p.aliases { color: var(--muted); font-size: 12px; }
+    .kb-empty {
+      padding: 26px 12px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes wave {
+      0%, 100% { transform: scaleY(0.45); opacity: 0.55; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+
+    @media (max-width: 940px) {
+      .workspace { grid-template-columns: 1fr; }
+      .state { min-height: 420px; }
+      .hero { padding-top: 36px; }
+    }
+    @media (max-width: 620px) {
+      .shell { width: min(100% - 26px, 1120px); }
+      .topbar { padding-top: 18px; }
+      .status { padding: 6px 9px; font-size: 11px; }
+      .hero { padding: 30px 0 24px; }
+      .eyebrow { margin-bottom: 14px; font-size: 10.5px; gap: 8px; }
+      .lede { font-size: 14.5px; line-height: 1.8; }
+      .modebar { align-items: stretch; }
+      .mode-tabs { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }
+      .mode-tab { padding: 8px 9px; }
+      .mode-tab small { display: none; }
+      .card { padding: 20px; border-radius: 22px; }
+      .card h2 { font-size: 18px; }
+      textarea { min-height: 166px; height: 166px; font-size: 17px; }
+      .api-grid { grid-template-columns: 1fr; }
+      .api-safe { display: none; }
+      .chips { grid-template-columns: 1fr; }
+      .chip-text { -webkit-line-clamp: 1; line-clamp: 1; }
+      .state { min-height: 360px; }
+      .state.empty, .state.loading { padding: 16px; }
+      .oracle { width: 170px; height: 170px; margin-bottom: 22px; }
+      .ring.r2 { inset: 18px; }
+      .ring.r3 { inset: 36px; }
+      .core { font-size: 30px; }
+      .result-head { align-items: flex-start; }
+      .verdict-row { margin-top: 15px; }
+      .confidence strong { font-size: 29px; }
+      .forces { grid-template-columns: 1fr; }
+      .heatmap { font-size: 17px; }
+      .legend .grow { margin-left: 0; width: 100%; }
+      .about { padding: 0 16px; border-radius: 16px; }
+      .about-body { padding-left: 0; }
+      .facts { grid-template-columns: 1fr; }
+      .fact { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+      .fact strong { margin-top: 0; font-size: 17px; }
+      .kb-sheet-head { padding: 16px 16px 10px; }
+      .kb-tools { padding: 0 16px 10px; }
+      .kb-list { padding: 0 16px 16px; }
+      footer { margin-bottom: 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand" aria-label="政黑立場小站">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+        <span>政黑立場小站</span>
+      </div>
+      <div class="status" id="status" role="status">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="status-text">正在確認本地模型…</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">
+        <span>2026 台北市長選舉</span>
+        <span class="sep" aria-hidden="true"></span>
+        <span>PTT 政黑板</span>
+      </p>
+      <h1>把風向，<em>聽</em>出來。</h1>
+      <p class="lede">貼上一句發言，讓 API 模型、本地 9B 或小型 BERT，判斷它真正偏向綠還是藍。<br>反諷、反串，也一起聽進去。</p>
+    </section>
+
+    <nav class="modebar" aria-label="模型模式">
+      <div class="mode-tabs" role="tablist" aria-label="選擇模型">
+        <button class="mode-tab" id="tab-api" data-mode="api" role="tab" aria-selected="false" type="button">
+          接 API <small>你的金鑰・外部模型</small>
+        </button>
+        <button class="mode-tab active" id="tab-llm" data-mode="llm" role="tab" aria-selected="true" type="button">
+          我的 9B <small>Qwen3.5 · 政黑立場 LoRA</small>
+        </button>
+        <button class="mode-tab" id="tab-local" data-mode="local" role="tab" aria-selected="false" type="button">
+          小型 BERT <small>0.1B · 基準線</small>
+        </button>
+      </div>
+      <p class="mode-note" id="mode-note">API 模式：用自己的金鑰呼叫你指定的模型；這句話會離開這台電腦，送給該供應商。</p>
+    </nav>
+
+    <section class="kb-panel" aria-label="外接知識庫">
+      <div class="kb-bar">
+        <div class="kb-info">
+          <span class="kb-tag">外接資料庫</span>
+          <strong id="kb-name">entities.json</strong>
+          <span class="kb-meta" id="kb-meta">正在讀取…</span>
+        </div>
+        <button class="ghost kb-open" id="kb-open" type="button">打開知識庫</button>
+      </div>
+      <p class="kb-hint" id="kb-hint">推理前會先從外接知識庫檢索命中的人物、事件與別名，再交給模型；資料庫不進訓練資料，修改 JSON 就會生效。</p>
+    </section>
+
+    <section class="workspace" aria-label="立場分類工具">
+      <article class="card input-card">
+        <div class="card-head">
+          <div>
+            <p class="kicker">YOUR SENTENCE</p>
+            <h2>貼上一句發言</h2>
+          </div>
+          <span class="mini-pill">最多 600 字</span>
+        </div>
+
+        <div class="api-box llm-box" id="llm-box" hidden>
+          <div class="api-box-head">
+            <span class="api-dot" id="llm-dot" aria-hidden="true"></span>
+          <span>我的 Qwen3.5 9B（政黑立場 LoRA）</span>
+            <span class="api-safe">K 槽模型・免金鑰</span>
+          </div>
+          <div class="llm-meta">
+            <span>9B · Q4_K_M · 5.2 GB 顯存</span>
+            <strong id="llm-status">正在確認模型…</strong>
+          </div>
+          <p class="api-hint">直接用這台電腦的 RTX 5060 跑，不上傳；雙擊桌面捷徑時會先預載模型，之後每句約 2 秒，30 分鐘沒用會自動釋放顯存。</p>
+        </div>
+
+        <div class="api-box" id="api-box" hidden>
+          <div class="api-box-head">
+            <span class="api-dot" aria-hidden="true"></span>
+            <span>OpenAI 相容 API</span>
+            <span class="api-safe">金鑰只留在此分頁</span>
+          </div>
+          <div class="api-grid">
+            <label class="field">
+              <span>供應商</span>
+              <select id="api-provider">
+                <option value="deepseek">DeepSeek</option>
+                <option value="openrouter">OpenRouter</option>
+                <option value="openai">OpenAI</option>
+                <option value="custom">自訂</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>模型名稱</span>
+              <input id="api-model" type="text" value="deepseek-v4-flash" placeholder="例如 deepseek-v4-flash"
+                spellcheck="false" autocomplete="off" autocapitalize="off">
+            </label>
+          </div>
+          <label class="field">
+            <span>API Base URL</span>
+            <input id="api-base" type="url" value="https://api.deepseek.com" placeholder="https://..."
+              spellcheck="false" autocomplete="off" autocapitalize="off">
+          </label>
+          <div class="field">
+            <span>API Key</span>
+            <div class="key-wrap">
+              <input id="api-key" type="password" placeholder="貼上你自己的 API 金鑰"
+                aria-label="API Key" spellcheck="false" autocomplete="new-password" autocapitalize="off">
+              <button class="key-toggle" id="toggle-key" type="button" aria-label="顯示或隱藏 API 金鑰">顯示</button>
+            </div>
+          </div>
+          <label class="check-row" id="thinking-row">
+            <input type="checkbox" id="api-thinking" checked>
+            <span>DeepSeek 思考模式</span>
+            <small>關掉比較快，反諷題可能差一點</small>
+          </label>
+          <p class="api-hint">金鑰只放在這個分頁的記憶體，送出時才經本機代理呼叫你選的 API；不寫檔、不進紀錄，重新整理頁面就要重貼。</p>
+        </div>
+
+        <div class="editor-wrap">
+          <textarea id="text" maxlength="600" spellcheck="false" autocomplete="off"
+            placeholder="例如：蔣市長好棒棒，大巨蛋漏水都能說成特色"
+            aria-label="要判斷立場的發言"></textarea>
+          <div class="editor-foot">
+            <span id="count">0 / 600</span>
+            <span>Ctrl + Enter 直接聽</span>
+          </div>
+        </div>
+
+        <div class="axis" aria-label="分類標籤說明">
+          <span class="axis-item green"><b></b>綠方：沈伯洋／民進黨</span>
+          <span class="axis-item blue"><b></b>藍方：蔣萬安／國民黨</span>
+        </div>
+
+        <div class="samples">
+          <p>沒有靈感？點一句，直接試。</p>
+          <div class="chips">
+            <button class="chip" type="button" data-text="蔣市長好棒棒，大巨蛋漏水都能說成特色">
+              <span class="chip-tag">反諷</span>
+              <span class="chip-text">蔣市長好棒棒，大巨蛋漏水都能說成特色</span>
+            </button>
+            <button class="chip" type="button" data-text="沈伯洋真的超強，空降台北沒幾個月就把市政名詞背起來了呢">
+              <span class="chip-tag">反串</span>
+              <span class="chip-text">沈伯洋真的超強，空降台北沒幾個月就把市政名詞背起來了呢</span>
+            </button>
+            <button class="chip" type="button" data-text="我台北市這次就是投沈伯洋，抗中保台的立場要有人守住。">
+              <span class="chip-tag">直白</span>
+              <span class="chip-text">我台北市這次就是投沈伯洋，抗中保台的立場要有人守住。</span>
+            </button>
+            <button class="chip" type="button" data-text="這次台北市長我支持蔣萬安，捷運跟都更都需要穩定的人來做。">
+              <span class="chip-tag">直白</span>
+              <span class="chip-text">這次台北市長我支持蔣萬安，捷運跟都更都需要穩定的人來做。</span>
+            </button>
+          </div>
+        </div>
+
+        <button id="go" class="go" type="button">
+          <span id="go-label">聽聽它的判斷</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <p id="input-error" class="error" role="alert" hidden></p>
+        <div class="input-tip">
+          <span class="tip-mark" aria-hidden="true">i</span>
+          <p>
+            <span id="tip-llm"><b>本地 9B：</b>改用 Qwen3.5 9B 在本機顯卡上判斷，不用金鑰，也不把句子送出去；暖機後每句約 2 秒。</span>
+            <span id="tip-local" hidden><b>把它當成語氣探測器。</b>模型只會二選一；遇到中立、短句或否定句，還是可能硬分錯邊。</span>
+            <span id="tip-api" hidden><b>API 模式：</b>這句話會送到你指定的供應商，換模型或關掉思考，答案都可能不同。</span>
+          </p>
+        </div>
+      </article>
+
+      <article class="card result-card" id="result-card">
+        <div class="state empty" id="state-empty">
+          <div class="oracle" aria-hidden="true">
+            <div class="ring r1"></div>
+            <div class="ring r2"></div>
+            <div class="ring r3"></div>
+            <div class="core"><span class="core-g">綠</span><span class="core-slash"></span><span class="core-b">藍</span></div>
+          </div>
+          <h2 id="empty-title">它會聽見哪一邊？</h2>
+          <p id="empty-text">貼上一句話，答案和理由就會出現在這裡。</p>
+        </div>
+
+        <div class="state loading" id="state-loading" hidden>
+          <div class="wave" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <h2 id="loading-title">它在聽語氣，不只看字面…</h2>
+          <p id="loading-text">正在逐字遮住、再問一次，通常 1–6 秒；長句會久一點。</p>
+        </div>
+
+        <div class="state result" id="state-result" hidden aria-live="polite">
+          <div class="result-head">
+            <span class="source-tag"><i aria-hidden="true"></i><span id="source-text">本地 BERT 的判斷</span></span>
+            <span class="mini-pill" id="source-pill">0.1B · 離線</span>
+          </div>
+
+          <div class="verdict-row">
+            <div class="verdict">
+              <span class="small">讀起來偏</span>
+              <span id="verdict-label">綠</span>
+            </div>
+            <div class="confidence">
+              <span class="label" id="conf-label">模型分數</span>
+              <strong id="conf">86%</strong>
+              <small id="margin">差距 72 個百分點</small>
+            </div>
+          </div>
+
+          <div class="bars" aria-label="兩邊機率">
+            <div class="prob-row green" id="row-green">
+              <span class="prob-name">綠方</span>
+              <div class="bar-track"><div class="bar-fill" id="bar-green"></div></div>
+              <span class="prob-pct" id="pct-green">0%</span>
+            </div>
+            <div class="prob-row blue" id="row-blue">
+              <span class="prob-name">藍方</span>
+              <div class="bar-track"><div class="bar-fill" id="bar-blue"></div></div>
+              <span class="prob-pct" id="pct-blue">0%</span>
+            </div>
+          </div>
+
+          <p class="plain-verdict" id="plain-verdict"></p>
+          <div class="caveat" id="caveat" hidden>
+            <b>小提醒</b>
+            <span>這句話沒有明顯的選戰詞彙，模型仍可能硬猜方向。當成示意就好，別當定論。</span>
+          </div>
+
+          <div id="local-explain">
+            <div class="divider"></div>
+
+            <div class="explain-head">
+              <div>
+                <p class="kicker">OCCLUSION TEST</p>
+                <h3>它是怎麼判斷的？</h3>
+              </div>
+              <span class="mini-pill">逐字遮住再看</span>
+            </div>
+            <p class="explain-summary" id="explain-summary"></p>
+
+            <div class="forces">
+              <div class="force-col">
+                <span class="force-label" id="force-pos-label">支撐這個判斷</span>
+                <div class="tags" id="force-pos"></div>
+              </div>
+              <div class="force-col neg">
+                <span class="force-label" id="force-neg-label">拉向另一邊</span>
+                <div class="tags" id="force-neg"></div>
+              </div>
+            </div>
+
+            <div class="heat-wrap">
+              <p class="heat-title">原文熱點</p>
+              <div class="heatmap" id="heatmap"></div>
+              <div class="legend">
+                <span><i class="dot-pos" aria-hidden="true"></i>挺目前的判斷</span>
+                <span><i class="dot-neg" aria-hidden="true"></i>拉向另一邊</span>
+                <span class="grow">顏色越深，遮掉後影響越大</span>
+              </div>
+            </div>
+            <p class="note" id="trunc-note" hidden>這句話超過模型長度（前 128 個 token）；它只看得到前面的段落，熱點也只涵蓋那一段。</p>
+            <p class="note">解釋是「逐字遮住」的敏感度測試，不是模型自己寫的理由；它顯示模型靠哪些字，不代表它真的懂了反諷。</p>
+          </div>
+
+          <div id="api-explain" hidden>
+            <div class="divider"></div>
+            <div class="explain-head">
+              <div>
+                <p class="kicker" id="generative-kicker">LOCAL MODEL'S OWN REASON</p>
+                <h3>它自己的解釋</h3>
+              </div>
+              <span class="mini-pill" id="generative-pill">本機模型自己寫的</span>
+            </div>
+            <p class="api-reason" id="api-reason"></p>
+            <p class="note" id="api-model-note"></p>
+            <p class="note" id="kb-hits" hidden></p>
+            <p class="note" id="generative-note">這是本機 9B 自己給的說法，和 0.1B BERT 的遮詞測試不同；同一個模型換提示詞，答案也可能改變。</p>
+          </div>
+
+          <div class="result-actions">
+            <button id="again" class="ghost" type="button">換一句再聽</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <details class="about">
+      <summary>三種模式的能耐與界線</summary>
+      <div class="about-body">
+        <p>下面三個數字是<b>小型 BERT（0.1B，3 個 seed 平均）</b>的課程測試：</p>
+        <div class="facts">
+          <div class="fact"><span>反諷考卷 · 36 句</span><strong>80%</strong></div>
+          <div class="fact"><span>人工金標 · 69 篇</span><strong>66%</strong></div>
+          <div class="fact"><span>真人 150 句 · 5 折</span><strong>約 71%</strong></div>
+        </div>
+        <p><b>小型 BERT（基準線）：</b>課程期末專題微調的 <code>ckiplab/bert-base-chinese</code> 分類器，只回答綠或藍。遇到中立、反問、短句、否定句或「不支持某某」時，很容易抓錯語氣；例如「不支持沈伯洋」和「沈伯洋爛死了」都會被它判成偏綠。<b>模型分數</b>只是它自己的輸出，不是答對機率。</p>
+        <p><b>解釋怎麼來：</b>把每個字單獨換成遮罩，看看它最後選的那一邊，機率掉多少；掉得越多，代表模型越依賴那個字。這是事後檢查，不是模型的思考過程。</p>
+        <p><b>我的 9B（預設）：</b>Qwen3.5 9B + 2026-12-24 訓練的政黑立場 LoRA（Q4_K_M）。正式考卷：反諷 77.8%（28/36）、PTT 真人 65.3%（98/150）、金標 55.1%（38/69）、手冊十題 10/10。推理前會先從外接知識庫 <code>entities.json</code> 檢索人物、事件與別名注入提示詞（不進訓練資料）；答案欄位與理由矛盾時後端會擋下。舊版 <code>qwen35-9b-local</code> 保留可回退。</p>
+        <p><b>接 API 模式：</b>同一頁可改接 OpenAI 相容的 <code>/chat/completions</code>，附上「判斷紀律」提示詞（區分客觀事實與主觀立場、禁止過度腦補、中性句一律綠方 50%／藍方 50%）。模型可回「中立」；金鑰只留在分頁記憶體、不落盤。</p>
+      </div>
+    </details>
+
+    <footer>
+      <span>127.0.0.1 本機服務 · 本地模式不連外網 · 輸入不儲存、不寫紀錄 · API 模式只送往你指定的供應商</span>
+      <button class="shutdown" id="shutdown" type="button">用完，關掉小站</button>
+    </footer>
+  </main>
+
+  <div class="goodbye" id="goodbye" hidden>
+    <div class="goodbye-inner">
+      <div class="goodbye-mark" aria-hidden="true"></div>
+      <h2>小站去休息了。</h2>
+      <p>剛才那句話沒有被存下來。<br>下次雙擊桌面的「政黑立場小站」，就會再醒過來。</p>
+    </div>
+  </div>
+
+  <div class="kb-modal" id="kb-modal" hidden role="dialog" aria-modal="true" aria-labelledby="kb-modal-title">
+    <div class="kb-sheet">
+      <div class="kb-sheet-head">
+        <div>
+          <p class="kicker">EXTERNAL KNOWLEDGE BASE</p>
+          <h2 id="kb-modal-title">外接知識庫 <span id="kb-modal-file">entities.json</span></h2>
+          <p class="kb-modal-sub" id="kb-modal-sub"></p>
+        </div>
+        <button class="ghost" id="kb-close" type="button">關閉</button>
+      </div>
+      <div class="kb-tools">
+        <input id="kb-search" type="search" placeholder="搜尋人物、別名、陣營或關鍵字…" autocomplete="off">
+        <span id="kb-count"></span>
+      </div>
+      <div class="kb-list" id="kb-list"></div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const $ = (id) => document.getElementById(id);
+      const els = {
+        status: $("status"),
+        statusText: $("status-text"),
+        kbName: $("kb-name"),
+        kbMeta: $("kb-meta"),
+        kbOpen: $("kb-open"),
+        kbModal: $("kb-modal"),
+        kbClose: $("kb-close"),
+        kbSearch: $("kb-search"),
+        kbCount: $("kb-count"),
+        kbList: $("kb-list"),
+        kbModalFile: $("kb-modal-file"),
+        kbModalSub: $("kb-modal-sub"),
+        kbHits: $("kb-hits"),
+        text: $("text"),
+        count: $("count"),
+        go: $("go"),
+        goLabel: $("go-label"),
+        error: $("input-error"),
+        tipLlm: $("tip-llm"),
+        tipLocal: $("tip-local"),
+        tipApi: $("tip-api"),
+        modeNote: $("mode-note"),
+        llmBox: $("llm-box"),
+        llmDot: $("llm-dot"),
+        llmStatus: $("llm-status"),
+        apiBox: $("api-box"),
+        provider: $("api-provider"),
+        apiModel: $("api-model"),
+        apiBase: $("api-base"),
+        apiKey: $("api-key"),
+        toggleKey: $("toggle-key"),
+        thinkingRow: $("thinking-row"),
+        apiThinking: $("api-thinking"),
+        card: $("result-card"),
+        empty: $("state-empty"),
+        emptyTitle: $("empty-title"),
+        emptyText: $("empty-text"),
+        loading: $("state-loading"),
+        loadingTitle: $("loading-title"),
+        loadingText: $("loading-text"),
+        result: $("state-result"),
+        sourceText: $("source-text"),
+        sourcePill: $("source-pill"),
+        confLabel: $("conf-label"),
+        verdict: $("verdict-label"),
+        conf: $("conf"),
+        margin: $("margin"),
+        rowGreen: $("row-green"),
+        rowBlue: $("row-blue"),
+        barGreen: $("bar-green"),
+        barBlue: $("bar-blue"),
+        pctGreen: $("pct-green"),
+        pctBlue: $("pct-blue"),
+        plainVerdict: $("plain-verdict"),
+        caveat: $("caveat"),
+        summary: $("explain-summary"),
+        posLabel: $("force-pos-label"),
+        negLabel: $("force-neg-label"),
+        posTags: $("force-pos"),
+        negTags: $("force-neg"),
+        heatmap: $("heatmap"),
+        truncNote: $("trunc-note"),
+        localExplain: $("local-explain"),
+        apiExplain: $("api-explain"),
+        apiReason: $("api-reason"),
+        apiModelNote: $("api-model-note"),
+        generativeKicker: $("generative-kicker"),
+        generativePill: $("generative-pill"),
+        generativeNote: $("generative-note"),
+        again: $("again"),
+        shutdown: $("shutdown"),
+        goodbye: $("goodbye")
+      };
+
+      const WINNER_COLORS = {
+        green: { win: "15,117,90", opp: "44,94,216" },
+        blue: { win: "44,94,216", opp: "15,117,90" },
+        neutral: { win: "104,115,116", opp: "104,115,116" }
+      };
+      const API_PRESETS = {
+        deepseek: { base: "https://api.deepseek.com", model: "deepseek-v4-flash" },
+        openrouter: { base: "https://openrouter.ai/api/v1", model: "" },
+        openai: { base: "https://api.openai.com/v1", model: "" },
+        custom: { base: "", model: "" }
+      };
+      const MODE_COPY = {
+        llm: {
+          button: "用我的 9B 判斷",
+          busy: "9B 正在想…",
+          emptyTitle: "我的 9B 上場。",
+          emptyText: "自己訓練的 Qwen3.5 9B（政黑立場 LoRA）會給立場、信心和它自己的理由。",
+          loadingTitle: "本地 9B 正在讀這句話…",
+          loadingText: "預載完成後每句約 2 秒；第一次載入模型可能要 1–3 分鐘。",
+          note: "我的 9B：Qwen3.5 9B + 政黑立場 LoRA（Q4_K_M）跑在 RTX 5060 上，不用金鑰、不連外網，推理前會先查外接知識庫。"
+        },
+        local: {
+          button: "聽聽它的判斷",
+          busy: "正在聽…",
+          emptyTitle: "它會聽見哪一邊？",
+          emptyText: "貼上一句話，答案和理由就會出現在這裡。",
+          loadingTitle: "它在聽語氣，不只看字面…",
+          loadingText: "正在逐字遮住、再問一次，通常 1–6 秒；長句會久一點。",
+          note: "本地模型 0.1B：快又免費，但短句、否定句與反諷很容易誤判。"
+        },
+        api: {
+          button: "用 API 判斷",
+          busy: "正在等 API…",
+          emptyTitle: "接上模型，聽它怎麼說。",
+          emptyText: "填好 API 設定，再貼上一句話；立場、信心和理由會出現在這裡。",
+          loadingTitle: "正在等 API 模型回答…",
+          loadingText: "通常幾秒到半分鐘；開著思考模式會更久。",
+          note: "API 模式：用自己的金鑰呼叫你指定的模型；這句話會離開這台電腦，送給該供應商。"
+        }
+      };
+      const TOKEN_CHAR = /[\p{L}\p{N}]/u;
+      let running = false;
+      let healthTimer = null;
+      let llmTimer = null;
+      let currentMode = "api";
+
+      const pct = (value) => Math.max(0, Math.min(100, Math.round(value * 100)));
+      const points = (value) => Math.max(1, Math.round(Math.abs(value) * 100));
+
+      function updateCount() {
+        els.count.textContent = `${els.text.value.length} / 600`;
+      }
+
+      function showError(message) {
+        els.error.textContent = message;
+        els.error.hidden = false;
+      }
+
+      function clearError() {
+        els.error.hidden = true;
+        els.error.textContent = "";
+      }
+
+      function setState(state) {
+        els.empty.hidden = state !== "empty";
+        els.loading.hidden = state !== "loading";
+        els.result.hidden = state !== "result";
+      }
+
+      function syncThinkingRow() {
+        let isDeepSeek = false;
+        try {
+          const parsed = new URL(els.apiBase.value.trim());
+          isDeepSeek = parsed.hostname.toLowerCase() === "api.deepseek.com";
+        } catch (_) {
+          isDeepSeek = false;
+        }
+        els.thinkingRow.hidden = !isDeepSeek;
+        els.apiThinking.disabled = !isDeepSeek;
+      }
+
+      function setMode(mode) {
+        if (running || !MODE_COPY[mode]) return;
+        currentMode = mode;
+        document.querySelectorAll(".mode-tab").forEach((tab) => {
+          const active = tab.dataset.mode === mode;
+          tab.classList.toggle("active", active);
+          tab.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        const copy = MODE_COPY[mode];
+        els.goLabel.textContent = copy.button;
+        els.emptyTitle.textContent = copy.emptyTitle;
+        els.emptyText.textContent = copy.emptyText;
+        els.loadingTitle.textContent = copy.loadingTitle;
+        els.loadingText.textContent = copy.loadingText;
+        els.modeNote.textContent = copy.note;
+        els.llmBox.hidden = mode !== "llm";
+        els.apiBox.hidden = mode !== "api";
+        els.tipLlm.hidden = mode !== "llm";
+        els.tipLocal.hidden = mode !== "local";
+        els.tipApi.hidden = mode !== "api";
+        if (mode === "api") syncThinkingRow();
+        if (mode === "llm") checkLlmStatus(true);
+        else els.statusText.textContent = "小站已就緒";
+        clearError();
+        els.card.removeAttribute("data-winner");
+        setState("empty");
+      }
+
+      function checkLlmStatus(schedule = false) {
+        clearTimeout(llmTimer);
+        fetch("/api/llm_status", { cache: "no-store" })
+          .then((response) => response.ok ? response.json() : Promise.reject())
+          .then((data) => {
+            els.llmDot.classList.remove("ready", "offline");
+            if (data.reachable && data.loaded) {
+              els.llmDot.classList.add("ready");
+              els.llmStatus.textContent = "已就緒";
+              els.status.classList.add("ok");
+              els.statusText.textContent = "本地 9B 已就緒";
+              return;
+            }
+            if (data.reachable) {
+              els.llmStatus.textContent = "待命（首次會載入）";
+              els.status.classList.add("ok");
+              els.statusText.textContent = "小站已就緒";
+            } else {
+              els.llmDot.classList.add("offline");
+              els.llmStatus.textContent = "尚未啟動";
+              els.statusText.textContent = "小站已就緒";
+            }
+            if (schedule) llmTimer = setTimeout(() => checkLlmStatus(true), 2500);
+          })
+          .catch(() => {
+            els.llmStatus.textContent = "無法確認";
+            if (schedule) llmTimer = setTimeout(() => checkLlmStatus(true), 3000);
+          });
+      }
+
+      function checkHealth(attempt = 0) {
+        clearTimeout(healthTimer);
+        fetch("/api/health", { cache: "no-store" })
+          .then((response) => response.ok ? response.json() : Promise.reject())
+          .then((data) => {
+            if (data && data.ok && data.ready) {
+              els.status.classList.add("ok");
+              els.statusText.textContent = "小站已就緒";
+            } else {
+              throw new Error("not ready");
+            }
+          })
+          .catch(() => {
+            els.status.classList.remove("ok");
+            els.statusText.textContent = "正在確認本地模型…";
+            if (attempt < 30) healthTimer = setTimeout(() => checkHealth(attempt + 1), 1500);
+          });
+      }
+
+      function appendText(parent, text) {
+        parent.appendChild(document.createTextNode(text));
+      }
+
+      function appendToken(parent, text) {
+        const node = document.createElement("strong");
+        node.className = "sum-token";
+        node.textContent = `「${text}」`;
+        parent.appendChild(node);
+      }
+
+      function uniqueByText(items) {
+        const seen = new Map();
+        for (const item of items) {
+          if (!seen.has(item.text)) seen.set(item.text, item);
+        }
+        return [...seen.values()];
+      }
+
+      function fillTags(container, items, label, base, winner) {
+        container.replaceChildren();
+        if (!items.length) {
+          const empty = document.createElement("span");
+          empty.className = "muted-tag";
+          empty.textContent = "沒有哪個字特別關鍵";
+          container.appendChild(empty);
+          return;
+        }
+        for (const token of items) {
+          const tag = document.createElement("span");
+          tag.className = "tag";
+          const word = document.createElement("b");
+          word.textContent = `「${token.text}」`;
+          const value = document.createElement("i");
+          value.textContent = `${points(token.delta)} 點`;
+          tag.appendChild(word);
+          tag.appendChild(value);
+          tag.title = `單獨遮住「${token.text}」後，${winner}的機率從 ${pct(base)}% 變成 ${pct(token.masked)}%。`;
+          container.appendChild(tag);
+        }
+      }
+
+      function renderExplanation(data) {
+        const base = data.probs[data.label_key];
+        const winner = data.label;
+        const loser = data.other_label;
+        const content = data.tokens.filter((token) => TOKEN_CHAR.test(token.text));
+        const positives = uniqueByText(
+          content.filter((token) => token.delta >= 0.008).sort((a, b) => b.delta - a.delta)
+        ).slice(0, 4);
+        const negatives = uniqueByText(
+          content.filter((token) => token.delta <= -0.008).sort((a, b) => a.delta - b.delta)
+        ).slice(0, 4);
+
+        els.posLabel.textContent = `拉向${winner}方（支撐判斷）`;
+        els.negLabel.textContent = `拉向${loser}方（反向拉扯）`;
+        fillTags(els.posTags, positives, winner, base, winner);
+        fillTags(els.negTags, negatives, loser, base, winner);
+
+        els.summary.replaceChildren();
+        if (positives.length) {
+          const first = positives[0];
+          appendText(els.summary, `模型讀成偏${winner}，最關鍵的是`);
+          appendToken(els.summary, first.text);
+          appendText(
+            els.summary,
+            `：單獨把它遮住，${winner}的機率從 ${pct(base)}% 掉到 ${pct(first.masked)}%（少 ${points(first.delta)} 個百分點）。`
+          );
+          if (positives.length > 1) {
+            appendText(els.summary, "其他有拉力的還有");
+            positives.slice(1).forEach((token, index, list) => {
+              appendToken(els.summary, token.text);
+              if (index < list.length - 2) appendText(els.summary, "、");
+              else if (index === list.length - 2) appendText(els.summary, "和");
+            });
+            appendText(els.summary, "。");
+          }
+        } else {
+          appendText(
+            els.summary,
+            `模型略偏${winner}，但沒有哪一個字單獨遮住就明顯改變結果；比較像是整體語氣和其他線索一起推過去的。`
+          );
+        }
+        if (negatives.length) {
+          const first = negatives[0];
+          appendText(els.summary, `另一邊，`);
+          appendToken(els.summary, first.text);
+          appendText(
+            els.summary,
+            `把風向拉向${loser}：遮住它，${winner}的機率反而升到 ${pct(first.masked)}%（多 ${points(first.delta)} 個百分點）。`
+          );
+        }
+
+        // 原文熱點
+        els.heatmap.replaceChildren();
+        const maxAbs = Math.max(0.05, ...data.tokens.map((token) => Math.abs(token.delta)));
+        let cursor = 0;
+        for (const token of data.tokens) {
+          if (token.start > cursor) {
+            appendText(els.heatmap, data.text.slice(cursor, token.start));
+          }
+          const span = document.createElement("span");
+          span.className = "tok";
+          span.textContent = data.text.slice(token.start, token.end);
+          const strength = Math.abs(token.delta);
+          if (strength >= 0.008) {
+            const norm = Math.min(1, strength / maxAbs);
+            const alpha = (0.09 + 0.4 * Math.pow(norm, 0.78)).toFixed(3);
+            const color = token.delta > 0 ? "--win-rgb" : "--opp-rgb";
+            span.style.backgroundColor = `rgba(var(${color}), ${alpha})`;
+          }
+          span.title = `單獨遮住「${token.text}」後，${winner}的機率從 ${pct(base)}% 變成 ${pct(token.masked)}%。`;
+          els.heatmap.appendChild(span);
+          cursor = Math.max(cursor, token.end);
+        }
+        if (cursor < data.text.length) {
+          appendText(els.heatmap, data.text.slice(cursor));
+        }
+        els.truncNote.hidden = !data.truncated;
+      }
+
+      function render(data) {
+        const mode = data.mode === "api" ? "api" : data.mode === "local_llm" ? "local_llm" : "local";
+        const generative = mode !== "local";
+        const colors = WINNER_COLORS[data.label_key] || WINNER_COLORS.neutral;
+        els.card.dataset.winner = data.label_key;
+        els.result.style.setProperty("--win-rgb", colors.win);
+        els.result.style.setProperty("--opp-rgb", colors.opp);
+
+        els.sourceText.textContent = mode === "api"
+          ? "API 模型的判斷"
+          : mode === "local_llm"
+            ? "本地 9B 的判斷"
+            : "小型 BERT 的判斷";
+        els.verdict.textContent = data.label;
+        els.verdict.classList.toggle("neutral", data.label_key === "neutral");
+        els.conf.textContent = `${pct(data.confidence)}%`;
+        els.margin.textContent = data.label_key === "neutral"
+          ? "兩邊各 50%"
+          : `差距 ${pct(data.margin)} 個百分點`;
+
+        els.pctGreen.textContent = `${pct(data.probs.green)}%`;
+        els.pctBlue.textContent = `${pct(data.probs.blue)}%`;
+        els.barGreen.style.width = `${pct(data.probs.green)}%`;
+        els.barBlue.style.width = `${pct(data.probs.blue)}%`;
+        els.rowGreen.classList.toggle("win", data.label_key === "green");
+        els.rowBlue.classList.toggle("win", data.label_key === "blue");
+
+        els.plainVerdict.replaceChildren();
+        const speaker = mode === "api" ? "API 模型" : mode === "local_llm" ? "本地 9B" : "模型";
+        if (data.label_key === "neutral") {
+          appendText(els.plainVerdict, `${speaker}把這句話讀成中立（綠方 50%／藍方 50%）。`);
+        } else {
+          appendText(els.plainVerdict, `${speaker}把這句話讀成偏向 `);
+          const strong = document.createElement("strong");
+          strong.textContent = `${data.label}方`;
+          els.plainVerdict.appendChild(strong);
+          appendText(els.plainVerdict, `（${data.label_key === "green" ? "沈伯洋／民進黨" : "蔣萬安／國民黨"}）。`);
+        }
+
+        if (generative) {
+          els.caveat.hidden = true;
+          els.localExplain.hidden = true;
+          els.apiExplain.hidden = false;
+          els.apiReason.textContent = data.reason || "這次模型沒有附解釋。";
+          const meta = [];
+          if (mode === "api") {
+            els.sourcePill.textContent = "API · 外部模型";
+            els.sourcePill.title = data.api_model || "";
+            els.confLabel.textContent = "API 自報信心";
+            els.generativeKicker.textContent = "API MODEL'S OWN REASON";
+            els.generativePill.textContent = "API 模型自己寫的";
+            els.generativeNote.textContent = "這是 API 模型自己給的說法，和 0.1B BERT 的遮詞測試不同；換模型或開關思考，立場與理由都可能改變。";
+            if (data.api_model) meta.push(`模型：${data.api_model}`);
+            if (data.thinking) meta.push("DeepSeek 思考模式：開");
+          } else {
+            els.sourcePill.textContent = "Qwen3.5 9B · 本機";
+            els.sourcePill.title = data.api_model || "";
+            els.confLabel.textContent = "9B 自報信心";
+            els.generativeKicker.textContent = "LOCAL 9B'S OWN REASON";
+            els.generativePill.textContent = "本機 9B 自己寫的";
+            els.generativeNote.textContent = "這是本機 9B 自己給的說法，和 0.1B BERT 的遮詞測試不同；同一個模型換提示詞，答案也可能改變。";
+            if (data.api_model) meta.push(`本機 Ollama：${data.api_model}`);
+          }
+          els.apiModelNote.textContent = meta.join(" · ");
+          const hits = Array.isArray(data.kb_hits) ? data.kb_hits : [];
+          els.kbHits.hidden = false;
+          els.kbHits.textContent = hits.length
+            ? `外接知識庫命中 ${hits.length} 筆：${hits.map((hit) => hit.entity + (hit.camp ? "：" + hit.camp : "")).join("、")}。`
+            : "外接知識庫這次沒有命中詞條，模型只依句子本身判斷。";
+        } else {
+          els.sourcePill.textContent = "0.1B · 基準線";
+          els.sourcePill.removeAttribute("title");
+          els.confLabel.textContent = "模型分數";
+          els.caveat.hidden = data.has_domain_cue;
+          els.localExplain.hidden = false;
+          els.apiExplain.hidden = true;
+          renderExplanation(data);
+        }
+        setState("result");
+      }
+
+      let kbData = null;
+
+      function pillClass(camp) {
+        if (camp.indexOf("綠") !== -1) return "green";
+        if (camp.indexOf("藍") !== -1) return "blue";
+        return "";
+      }
+
+      function renderKbList(query = "") {
+        const q = query.trim().toLowerCase();
+        const entries = kbData && Array.isArray(kbData.entries) ? kbData.entries : [];
+        const filtered = q
+          ? entries.filter((entry) =>
+              [entry.entity, entry.id, entry.type, entry.camp, entry.context, ...(entry.aliases || [])]
+                .join(" ")
+                .toLowerCase()
+                .includes(q)
+            )
+          : entries;
+        els.kbCount.textContent = `${filtered.length} / ${entries.length} 筆`;
+        els.kbList.replaceChildren();
+        if (!filtered.length) {
+          const empty = document.createElement("p");
+          empty.className = "kb-empty";
+          empty.textContent = entries.length ? "找不到符合的詞條。" : "目前讀不到外接知識庫。";
+          els.kbList.appendChild(empty);
+          return;
+        }
+        for (const entry of filtered) {
+          const item = document.createElement("article");
+          item.className = "kb-item";
+          const top = document.createElement("div");
+          top.className = "kb-item-top";
+          const name = document.createElement("b");
+          name.textContent = entry.entity;
+          top.appendChild(name);
+          const typeNames = { person: "人物", party: "政黨", event: "事件", term: "詞彙" };
+          const type = document.createElement("span");
+          type.className = "kb-pill";
+          type.textContent = typeNames[entry.type] || entry.type;
+          top.appendChild(type);
+          if (entry.camp) {
+            const camp = document.createElement("span");
+            camp.className = `kb-pill ${pillClass(entry.camp)}`;
+            camp.textContent = entry.camp;
+            top.appendChild(camp);
+          }
+          const prio = document.createElement("span");
+          prio.className = "kb-item-prio";
+          prio.textContent = `優先序 ${entry.priority} · ${entry.id}`;
+          top.appendChild(prio);
+          item.appendChild(top);
+          if (entry.aliases && entry.aliases.length) {
+            const aliases = document.createElement("p");
+            aliases.className = "aliases";
+            aliases.textContent = `別名：${entry.aliases.join("、")}`;
+            item.appendChild(aliases);
+          }
+          if (entry.context) {
+            const context = document.createElement("p");
+            context.textContent = entry.context;
+            item.appendChild(context);
+          }
+          els.kbList.appendChild(item);
+        }
+      }
+
+      function loadKb() {
+        return fetch("/api/kb", { cache: "no-store" })
+          .then((response) => response.ok ? response.json() : Promise.reject())
+          .then((data) => {
+            kbData = data;
+            if (data.ok) {
+              els.kbName.textContent = data.file || "entities.json";
+              els.kbModalFile.textContent = data.file || "entities.json";
+              els.kbMeta.textContent = `${data.count} 筆${data.updated_at ? ` · 更新 ${data.updated_at}` : ""}`;
+              els.kbModalSub.textContent = `${data.description ? data.description + "　" : ""}本機外接 JSON，共 ${data.count} 筆；推理前即時檢索，修改檔案就生效。`;
+            } else {
+              els.kbMeta.textContent = "讀不到知識庫檔案";
+              els.kbModalSub.textContent = "找不到或無法解析外接知識庫檔案。";
+            }
+            renderKbList(els.kbSearch.value);
+          })
+          .catch(() => {
+            kbData = null;
+            els.kbMeta.textContent = "無法確認";
+            renderKbList(els.kbSearch.value);
+          });
+      }
+
+      function openKb() {
+        els.kbModal.hidden = false;
+        loadKb();
+        els.kbSearch.focus();
+      }
+
+      function closeKb() {
+        els.kbModal.hidden = true;
+      }
+
+      async function analyze() {
+        if (running) return;
+        clearError();
+        const raw = els.text.value.trim();
+        if (!raw) {
+          showError("先貼上一句發言，或點上面的示範。");
+          els.text.focus();
+          return;
+        }
+        if (raw.length > 600) {
+          showError("最多 600 個字，請先縮短一點。");
+          return;
+        }
+
+        let endpoint = currentMode === "llm" ? "/api/classify_local_llm" : "/api/analyze";
+        let payload = { text: raw };
+        if (currentMode === "api") {
+          const baseUrl = els.apiBase.value.trim();
+          const model = els.apiModel.value.trim();
+          const apiKey = els.apiKey.value.trim();
+          if (!baseUrl || !model || !apiKey) {
+            showError("API 模式要先填 Base URL、模型名稱和金鑰。");
+            if (!baseUrl) els.apiBase.focus();
+            else if (!model) els.apiModel.focus();
+            else els.apiKey.focus();
+            return;
+          }
+          endpoint = "/api/classify_cloud";
+          payload = {
+            text: raw,
+            base_url: baseUrl,
+            model: model,
+            api_key: apiKey,
+            thinking: !els.apiThinking.disabled && els.apiThinking.checked
+          };
+        }
+
+        els.text.value = raw;
+        updateCount();
+        running = true;
+        els.go.disabled = true;
+        els.goLabel.textContent = MODE_COPY[currentMode].busy;
+        setState("loading");
+
+        try {
+          const response = await fetch(endpoint, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "X-Stance-Demo": "1"
+            },
+            body: JSON.stringify(payload)
+          });
+          let data = null;
+          try { data = await response.json(); } catch (_) { /* 下面再處理 */ }
+          if (!response.ok || !data || !data.ok) {
+            throw new Error((data && data.error) || "小站這次沒有回應，請再試一次。");
+          }
+          render(data);
+          if (currentMode === "llm") checkLlmStatus(false);
+        } catch (error) {
+          setState("empty");
+          els.card.removeAttribute("data-winner");
+          showError(error instanceof Error && error.message ? error.message : "小站這次沒有回應，請再試一次。");
+        } finally {
+          running = false;
+          els.go.disabled = false;
+          els.goLabel.textContent = MODE_COPY[currentMode].button;
+        }
+      }
+
+      els.text.addEventListener("input", () => {
+        updateCount();
+        if (!els.error.hidden) clearError();
+      });
+      els.text.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" && (event.ctrlKey || event.metaKey) && !event.isComposing) {
+          event.preventDefault();
+          analyze();
+        }
+      });
+      els.go.addEventListener("click", analyze);
+      els.again.addEventListener("click", () => {
+        els.text.focus();
+        els.text.select();
+      });
+
+      document.querySelectorAll(".chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          if (running) return;
+          els.text.value = chip.dataset.text || "";
+          updateCount();
+          clearError();
+          analyze();
+        });
+      });
+
+      document.querySelectorAll(".mode-tab").forEach((tab) => {
+        tab.addEventListener("click", () => setMode(tab.dataset.mode));
+      });
+
+      els.provider.addEventListener("change", () => {
+        const preset = API_PRESETS[els.provider.value] || API_PRESETS.custom;
+        els.apiBase.value = preset.base;
+        els.apiModel.value = preset.model;
+        els.apiModel.placeholder = els.provider.value === "custom"
+          ? "你的模型 ID"
+          : "例如 deepseek-v4-flash";
+        syncThinkingRow();
+        if (!els.error.hidden) clearError();
+      });
+      els.apiBase.addEventListener("input", syncThinkingRow);
+      [els.apiBase, els.apiModel, els.apiKey].forEach((input) => {
+        input.addEventListener("input", () => {
+          if (!els.error.hidden) clearError();
+        });
+      });
+      els.toggleKey.addEventListener("click", () => {
+        const showing = els.apiKey.type === "text";
+        els.apiKey.type = showing ? "password" : "text";
+        els.toggleKey.textContent = showing ? "顯示" : "隱藏";
+        els.toggleKey.setAttribute("aria-label", showing ? "顯示 API 金鑰" : "隱藏 API 金鑰");
+      });
+
+      els.kbOpen.addEventListener("click", openKb);
+      els.kbClose.addEventListener("click", closeKb);
+      els.kbSearch.addEventListener("input", () => renderKbList(els.kbSearch.value));
+      els.kbModal.addEventListener("click", (event) => {
+        if (event.target === els.kbModal) closeKb();
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && !els.kbModal.hidden) closeKb();
+      });
+
+      els.shutdown.addEventListener("click", async () => {
+        if (running) return;
+        const confirmed = window.confirm("要讓小站休息嗎？\n下次雙擊桌面的「政黑立場小站」就會再打開。");
+        if (!confirmed) return;
+        try {
+          await fetch("/api/shutdown", {
+            method: "POST",
+            headers: { "X-Stance-Demo": "1" }
+          });
+        } catch (_) { /* 服務可能已經關掉 */ }
+        document.querySelector(".shell").hidden = true;
+        els.goodbye.hidden = false;
+      });
+
+      loadKb();
+      setMode("llm");
+      updateCount();
+      checkHealth();
+    })();
+  </script>
+</body>
+</html>
